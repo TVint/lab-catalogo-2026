@@ -292,22 +292,27 @@
         <canvas id="s3d-canvas"></canvas>
         <div id="s3d-loading" class="s3d-loading" hidden>
           <div class="spinner"></div>
-          <span>Inizializzazione scena 3D…</span>
+          <span>Generazione modello 3D…</span>
         </div>
-        <div class="viewport-hint">Trascina per ruotare · Cursore per riflesso · Pinch/rotella zoom</div>
+        <div class="viewport-hint">Trascina 360° · Pinch/rotella zoom · Muovi lo slider Esploso</div>
       </div>
 
       <div class="modal-bottom-dock">
-        <div class="modal-controls">
-          <button id="s3d-mode-toggle" class="ctrl-btn ctrl-btn--toggle" type="button">
-            Tavola Vetro
+        <div class="modal-controls modal-controls--3d">
+          <label class="explode-control" for="s3d-explode">
+            <span>Esploso</span>
+            <input id="s3d-explode" type="range" min="0" max="100" value="0" />
+            <em id="s3d-explode-val">0%</em>
+          </label>
+          <button id="s3d-wireframe" class="ctrl-btn ctrl-btn--toggle" type="button" aria-pressed="false">
+            Raggi X
           </button>
           <button id="s3d-autorotate" class="ctrl-btn ctrl-btn--toggle" type="button" aria-pressed="true">
             Autorota
           </button>
           <button id="s3d-reset" class="ctrl-btn" type="button">Reset</button>
         </div>
-        <div id="s3d-strip" class="modal-strip modal-strip--thumbs" aria-label="Render disponibili"></div>
+        <div id="s3d-strip" class="modal-strip modal-strip--thumbs" aria-label="Modelli 3D disponibili"></div>
       </div>
     </div>
 

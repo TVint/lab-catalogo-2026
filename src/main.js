@@ -2,6 +2,7 @@ import './styles.css';
 import { PageFlip } from 'page-flip';
 import { CadInspector } from './cadInspector.js';
 import { Stage3D } from './stage3d.js';
+import { PROCEDURAL_MODELS, getModelForPage } from './models3d.js';
 
 const BASE_URL = import.meta.env.BASE_URL;
 const MOBILE_BREAKPOINT = 820;
@@ -270,26 +271,23 @@ function updateUI(index) {
     els.bnavCadBadge.hidden = true;
   }
 
-  // Renders on active spread
-  const seenRenders = new Set();
+  // Real 3D model available for current spread (pages 7–50)
+  const spreadModelIds = new Set();
   activeSpreadRenders = [];
   pages.forEach((p) => {
-    (p.renders || []).forEach((rid) => {
-      if (seenRenders.has(rid)) return;
-      const item = renderById.get(rid);
-      if (item) {
-        seenRenders.add(rid);
-        activeSpreadRenders.push(item);
-      }
-    });
+    const matched = PROCEDURAL_MODELS.find((m) => m.pages.includes(p.page_number));
+    if (matched && !spreadModelIds.has(matched.id)) {
+      spreadModelIds.add(matched.id);
+      activeSpreadRenders.push(matched);
+    }
   });
 
   if (activeSpreadRenders.length > 0) {
     els.btnOpen3d.hidden = false;
-    els.renderBadge.textContent = String(activeSpreadRenders.length);
+    els.renderBadge.textContent = '3D';
     els.bnav3d.classList.add('has-content');
     els.bnav3dBadge.hidden = false;
-    els.bnav3dBadge.textContent = String(activeSpreadRenders.length);
+    els.bnav3dBadge.textContent = '3D';
   } else {
     els.btnOpen3d.hidden = true;
     els.bnav3d.classList.remove('has-content');
@@ -566,20 +564,22 @@ function buildCadDirectory(query = '') {
 }
 
 function buildGallery() {
-  const renders = manifest.renders || [];
-  els.galleryCount.textContent = String(renders.length);
+  const realModels = PROCEDURAL_MODELS;
+  els.galleryCount.textContent = String(realModels.length);
 
-  const cats = ['Tutti', ...new Set(renders.map((r) => r.category))];
+  const cats = ['Modelli 3D', 'Render KeyShot'];
+  if (!cats.includes(galleryCategory)) galleryCategory = 'Modelli 3D';
+
   els.galleryFilters.innerHTML = '';
   cats.forEach((cat) => {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'filter-pill' + (cat === galleryCategory ? ' is-active' : '');
-    btn.textContent = shortSectionName(cat);
+    btn.textContent = cat === 'Modelli 3D' ? `Modelli 3D (${realModels.length})` : `Render KeyShot (${(manifest.renders || []).length})`;
     btn.addEventListener('click', () => {
       galleryCategory = cat;
-      els.galleryFilters.querySelectorAll('.filter-pill').forEach((el) => {
-        el.classList.toggle('is-active', el.textContent === shortSectionName(cat));
+      els.galleryFilters.querySelectorAll('.filter-pill').forEach((el, i) => {
+        el.classList.toggle('is-active', cats[i] === cat);
       });
       renderGalleryGrid();
     });
@@ -590,11 +590,45 @@ function buildGallery() {
 }
 
 function renderGalleryGrid() {
-  const renders = (manifest.renders || []).filter(
-    (r) => galleryCategory === 'Tutti' || r.category === galleryCategory
-  );
   els.galleryGrid.innerHTML = '';
 
+  if (galleryCategory === 'Modelli 3D') {
+    PROCEDURAL_MODELS.forEach((model, idx) => {
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'gallery-card';
+
+      const media = document.createElement('div');
+      media.className = 'gallery-card-media';
+      media.innerHTML = `
+        <svg viewBox="0 0 64 64" width="44" height="44" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+          <path d="M32 6 54 18.5v27L32 58 10 45.5v-27L32 6Z"/>
+          <path d="M32 58V31M32 31 54 18.5M32 31 10 18.5" opacity="0.72"/>
+          <path d="M32 18 44 25v14l-12 7-12-7V25l12-7Z" opacity="0.35"/>
+        </svg>`;
+
+      const info = document.createElement('div');
+      info.className = 'gallery-card-info';
+      const cat = document.createElement('div');
+      cat.className = 'gallery-card-cat';
+      cat.textContent = shortSectionName(model.category);
+      const name = document.createElement('div');
+      name.className = 'gallery-card-name';
+      name.textContent = model.title;
+      info.append(cat, name);
+
+      card.append(media, info);
+      card.addEventListener('click', () => {
+        closeSheets();
+        stage3d.open(PROCEDURAL_MODELS, idx);
+      });
+      els.galleryGrid.appendChild(card);
+    });
+    return;
+  }
+
+  // Secondary reference tab: original KeyShot PSD cutouts opened cleanly in 600% zoom inspector
+  const renders = manifest.renders || [];
   renders.forEach((r, idx) => {
     const card = document.createElement('button');
     card.type = 'button';
@@ -602,18 +636,11 @@ function renderGalleryGrid() {
 
     const media = document.createElement('div');
     media.className = 'gallery-card-media';
-    if (r.type === 'image') {
-      const img = document.createElement('img');
-      img.src = `${BASE_URL}${r.file}`;
-      img.alt = r.label;
-      img.loading = 'lazy';
-      media.appendChild(img);
-    } else {
-      const lbl = document.createElement('span');
-      lbl.className = 'mono-meta';
-      lbl.textContent = `.${r.format.toUpperCase()} 3D`;
-      media.appendChild(lbl);
-    }
+    const img = document.createElement('img');
+    img.src = `${BASE_URL}${r.file}`;
+    img.alt = r.label;
+    img.loading = 'lazy';
+    media.appendChild(img);
 
     const info = document.createElement('div');
     info.className = 'gallery-card-info';
@@ -628,7 +655,20 @@ function renderGalleryGrid() {
     card.append(media, info);
     card.addEventListener('click', () => {
       closeSheets();
-      stage3d.open(renders, idx);
+      cadInspector.open(
+        renders.map((it) => ({
+          title: it.label,
+          section: it.category,
+          page_number: it.pages?.[0] || '—',
+          file: it.file,
+          width: it.width || 1400,
+          height: it.height || 1400,
+          dpi: 300,
+          scale_pct: 100,
+          isPage: true,
+        })),
+        idx
+      );
     });
     els.galleryGrid.appendChild(card);
   });
@@ -705,7 +745,7 @@ function bindEvents() {
     toggleSectionRibbon(false);
     if (activeSpreadRenders.length > 0) {
       closeSheets();
-      stage3d.open(activeSpreadRenders, 0);
+      stage3d.open(PROCEDURAL_MODELS, activeSpreadRenders[0].id);
     } else {
       openSheet(els.galleryDrawer, els.bnav3d);
     }
@@ -732,7 +772,9 @@ function bindEvents() {
     if (activeSpreadDrawings.length > 0) cadInspector.open(activeSpreadDrawings, 0);
   });
   els.btnOpen3d.addEventListener('click', () => {
-    if (activeSpreadRenders.length > 0) stage3d.open(activeSpreadRenders, 0);
+    const firstPage = manifest.pages[currentIndex]?.page_number || 18;
+    const m = activeSpreadRenders[0] || getModelForPage(firstPage);
+    stage3d.open(PROCEDURAL_MODELS, m.id);
   });
 
   // Close buttons & backdrop
