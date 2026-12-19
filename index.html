@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0" />
+    <meta name="theme-color" content="#0f0f11" />
+    <title>LAB Catalogo 2026 — Edizione Interattiva</title>
+    <meta
+      name="description"
+      content="Catalogo tecnico interattivo LAB Bittolo 2026: controtelai, monoblocchi Termo-Iso, componenti e prodotti finiti con ispettore disegni CAD e stage 3D WebGL."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f0f11'/%3E%3Cpath d='M8 8h4v12h12v4H8z' fill='%23f4f4f0'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <div class="studio-vignette" aria-hidden="true"></div>
+
+    <!-- Initial Loader -->
+    <div id="loader" class="loader" role="status" aria-live="polite">
+      <div class="loader-inner">
+        <div class="loader-mark">LAB<span>/</span>2026</div>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+        <p class="loader-text">CARICAMENTO CATALOGO…</p>
+      </div>
+    </div>
+
+    <!-- Compact Mobile-First Top Bar -->
+    <header class="topbar">
+      <button id="btn-home" class="brand" type="button" title="Torna alla copertina">
+        <span class="brand-name">LAB</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-year">2026</span>
+      </button>
+
+      <div class="page-meta">
+        <span id="meta-section" class="meta-section">Introduzione</span>
+        <span id="meta-label" class="meta-label">Copertina</span>
+      </div>
+
+      <button id="btn-fullscreen" class="icon-pill" type="button" title="Schermo intero" aria-label="Schermo intero">
+        <svg class="icon-expand" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+        </svg>
+        <svg class="icon-compress" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />
+        </svg>
+      </button>
+    </header>
+
+    <!-- Main Flipbook Stage -->
+    <main class="stage">
+      <button id="nav-prev" class="side-nav side-nav--prev" type="button" aria-label="Pagina precedente" title="Pagina precedente (←)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+
+      <div class="book-arena">
+        <div id="book-frame" class="book-frame">
+          <div id="flipbook" class="flipbook"></div>
+          <div id="spine-shadow" class="spine-shadow" aria-hidden="true"></div>
+        </div>
+
+        <!-- Contextual Pills (visible cleanly on spreads with CAD/3D) -->
+        <div id="context-bar" class="context-bar" aria-live="polite">
+          <button id="btn-open-cad" class="context-pill context-pill--cad" type="button" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5" />
+              <path d="M20 20l-4.2-4.2M11 8v6M8 11h6" />
+            </svg>
+            <span>Esplora Disegno CAD</span>
+            <span id="cad-badge" class="pill-count">0</span>
+          </button>
+          <button id="btn-open-3d" class="context-pill context-pill--3d" type="button" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2 3.5 6.8v10.4L12 22l8.5-4.8V6.8L12 2Z" />
+              <path d="M12 22V12M12 12l8.5-5.2M12 12 3.5 6.8" />
+            </svg>
+            <span>Vista 3D</span>
+            <span id="render-badge" class="pill-count">0</span>
+          </button>
+        </div>
+      </div>
+
+      <button id="nav-next" class="side-nav side-nav--next" type="button" aria-label="Pagina successiva" title="Pagina successiva (→)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </main>
+
+    <!-- Mobile-First Bottom Shell (Quick Sections + Scrubber + 5-Action Tab Bar) -->
+    <footer class="bottom-shell">
+      <!-- Pop-up Quick Section Pills Bar -->
+      <div id="section-ribbon" class="section-ribbon" aria-label="Salto rapido sezioni" hidden>
+        <div id="section-pills" class="section-pills"></div>
+      </div>
+
+      <!-- Scrubber Row -->
+      <div class="scrub-row">
+        <button id="dock-prev" class="scrub-btn" type="button" aria-label="Pagina precedente">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+        </button>
+
+        <div class="scrubber-wrap">
+          <div id="scrubber-ticks" class="scrubber-ticks" aria-hidden="true"></div>
+          <div id="scrubber-tooltip" class="scrubber-tooltip" aria-hidden="true">Pag. 1</div>
+          <input id="page-slider" class="page-slider" type="range" min="1" max="52" value="1" aria-label="Scorri le pagine del catalogo" />
+        </div>
+
+        <div id="page-counter" class="page-counter">01/52</div>
+
+        <button id="dock-next" class="scrub-btn" type="button" aria-label="Pagina successiva">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+        </button>
+      </div>
+
+      <!-- Persistent Thumb-Friendly Bottom Navigation Bar -->
+      <nav class="bottom-nav" aria-label="Menu principale">
+        <button id="bnav-toc" class="bnav-item" type="button" aria-expanded="false" aria-controls="toc-drawer">
+          <span class="bnav-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" /></svg>
+          </span>
+          <span class="bnav-label">Indice</span>
+        </button>
+
+        <button id="bnav-grid" class="bnav-item" type="button" aria-expanded="false" aria-controls="grid-drawer">
+          <span class="bnav-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="4" width="6.5" height="6.5" rx="1.2" />
+              <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2" />
+              <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2" />
+              <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2" />
+            </svg>
+          </span>
+          <span class="bnav-label">Pagine</span>
+        </button>
+
+        <button id="bnav-sections" class="bnav-item bnav-item--center" type="button" aria-expanded="false" aria-controls="section-ribbon">
+          <span class="bnav-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7.5 12 3l8 4.5-8 4.5L4 7.5Z" />
+              <path d="M4 12.5 12 17l8-4.5M4 17l8 4.5 8-4.5" />
+            </svg>
+          </span>
+          <span class="bnav-label">Sezioni</span>
+        </button>
+
+        <button id="bnav-cad" class="bnav-item" type="button" aria-label="Disegni CAD">
+          <span class="bnav-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6" />
+              <path d="M20 20l-4-4M11 8.2v5.6M8.2 11h5.6" />
+            </svg>
+            <span id="bnav-cad-badge" class="bnav-badge bnav-badge--cad" hidden>0</span>
+          </span>
+          <span class="bnav-label">CAD</span>
+        </button>
+
+        <button id="bnav-3d" class="bnav-item" type="button" aria-label="Render 3D">
+          <span class="bnav-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.5 4 7v10l8 4.5 8-4.5V7l-8-4.5Z" />
+              <path d="M12 21.5V11.5M12 11.5 20 7M12 11.5 4 7" />
+            </svg>
+            <span id="bnav-3d-badge" class="bnav-badge bnav-badge--3d" hidden>0</span>
+          </span>
+          <span class="bnav-label">3D</span>
+        </button>
+      </nav>
+    </footer>
+
+    <!-- Shared Sheet Backdrop -->
+    <div id="sheet-backdrop" class="drawer-backdrop" hidden></div>
+
+    <!-- Indice Sheet / Drawer -->
+    <aside id="toc-drawer" class="sheet sheet--left" aria-label="Indice del catalogo" hidden>
+      <div class="sheet-handle" aria-hidden="true"><span></span></div>
+      <div class="drawer-header">
+        <div>
+          <span class="eyebrow">NAVIGAZIONE</span>
+          <h2>Indice generale</h2>
+        </div>
+        <button class="icon-close" data-close-sheets type="button" aria-label="Chiudi indice">×</button>
+      </div>
+      <div class="sheet-search">
+        <input id="toc-search" type="search" placeholder="Cerca pagina, prodotto o sezione…" autocomplete="off" />
+      </div>
+      <div id="toc-content" class="drawer-body toc-body"></div>
+    </aside>
+
+    <!-- Visual Pages Grid Sheet -->
+    <aside id="grid-drawer" class="sheet sheet--center" aria-label="Panoramica tutte le pagine" hidden>
+      <div class="sheet-handle" aria-hidden="true"><span></span></div>
+      <div class="drawer-header">
+        <div>
+          <span class="eyebrow">CONSULTAZIONE RAPIDA</span>
+          <h2>Tutte le pagine (52)</h2>
+        </div>
+        <button class="icon-close" data-close-sheets type="button" aria-label="Chiudi panoramica">×</button>
+      </div>
+      <div id="grid-filters" class="filter-row"></div>
+      <div id="grid-content" class="drawer-body page-grid"></div>
+    </aside>
+
+    <!-- CAD Directory Sheet (opened from bottom menu when current spread has no CAD or searching all CADs) -->
+    <aside id="cad-list-drawer" class="sheet sheet--left" aria-label="Archivio disegni CAD" hidden>
+      <div class="sheet-handle" aria-hidden="true"><span></span></div>
+      <div class="drawer-header">
+        <div>
+          <span class="eyebrow">DISEGNI TECNICI · 300 DPI</span>
+          <h2 id="cad-list-title">Archivio CAD</h2>
+        </div>
+        <button class="icon-close" data-close-sheets type="button" aria-label="Chiudi archivio CAD">×</button>
+      </div>
+      <div class="sheet-search">
+        <input id="cad-search" type="search" placeholder="Cerca disegno CAD (es. angolo, frangisole, vmc)…" autocomplete="off" />
+      </div>
+      <div id="cad-list-content" class="drawer-body cad-list-body"></div>
+    </aside>
+
+    <!-- 3D Render Gallery Sheet / Drawer -->
+    <aside id="gallery-drawer" class="sheet sheet--right" aria-label="Galleria Render 3D" hidden>
+      <div class="sheet-handle" aria-hidden="true"><span></span></div>
+      <div class="drawer-header">
+        <div>
+          <span class="eyebrow">STAGE WEBGL</span>
+          <h2>Galleria 3D <span id="gallery-count" class="count-inline">0</span></h2>
+        </div>
+        <button class="icon-close" data-close-sheets type="button" aria-label="Chiudi galleria">×</button>
+      </div>
+      <div id="gallery-filters" class="filter-row"></div>
+      <div id="gallery-grid" class="drawer-body gallery-grid"></div>
+    </aside>
+
+    <!-- Full-screen CAD Inspector Modal -->
+    <div id="cad-modal" class="modal modal--cad" role="dialog" aria-modal="true" aria-label="Ispettore disegni CAD" hidden>
+      <div class="modal-topbar">
+        <div class="modal-title-group">
+          <span class="eyebrow">CAD INSPECTOR</span>
+          <h3 id="cad-title">Disegno tecnico</h3>
+          <span id="cad-meta" class="mono-meta">—</span>
+        </div>
+        <button id="cad-close" class="icon-close" type="button" aria-label="Chiudi ispettore CAD">×</button>
+      </div>
+
+      <div id="cad-viewport" class="cad-viewport">
+        <div id="cad-grid-bg" class="cad-grid-bg" aria-hidden="true"></div>
+        <div id="cad-panzoom-target" class="cad-panzoom-target">
+          <img id="cad-image" alt="Disegno tecnico CAD" draggable="false" />
+        </div>
+        <div class="viewport-hint">Pinch o rotella fino a 600% · Trascina per spostare</div>
+      </div>
+
+      <div class="modal-bottom-dock">
+        <div class="modal-controls">
+          <div class="control-group">
+            <button id="cad-zoom-out" class="ctrl-btn" type="button" aria-label="Riduci zoom">−</button>
+            <span id="cad-zoom-pct" class="zoom-readout">100%</span>
+            <button id="cad-zoom-in" class="ctrl-btn" type="button" aria-label="Aumenta zoom">+</button>
+          </div>
+          <button id="cad-reset" class="ctrl-btn" type="button">Reset</button>
+          <button id="cad-blueprint" class="ctrl-btn ctrl-btn--toggle" type="button" aria-pressed="false">
+            Blueprint
+          </button>
+        </div>
+        <div id="cad-strip" class="modal-strip" aria-label="Disegni associati"></div>
+      </div>
+    </div>
+
+    <!-- Full-screen Three.js 3D Render Stage Modal -->
+    <div id="stage3d-modal" class="modal modal--3d" role="dialog" aria-modal="true" aria-label="Stage 3D interattivo" hidden>
+      <div class="modal-topbar">
+        <div class="modal-title-group">
+          <span class="eyebrow">THREE.JS WEBGL</span>
+          <h3 id="s3d-title">Render 3D</h3>
+          <span id="s3d-meta" class="mono-meta">—</span>
+        </div>
+        <button id="s3d-close" class="icon-close" type="button" aria-label="Chiudi stage 3D">×</button>
+      </div>
+
+      <div id="s3d-viewport" class="s3d-viewport">
+        <canvas id="s3d-canvas"></canvas>
+        <div id="s3d-loading" class="s3d-loading" hidden>
+          <div class="spinner"></div>
+          <span>Inizializzazione scena 3D…</span>
+        </div>
+        <div class="viewport-hint">Trascina per ruotare · Cursore per riflesso · Pinch/rotella zoom</div>
+      </div>
+
+      <div class="modal-bottom-dock">
+        <div class="modal-controls">
+          <button id="s3d-mode-toggle" class="ctrl-btn ctrl-btn--toggle" type="button">
+            Tavola Vetro
+          </button>
+          <button id="s3d-autorotate" class="ctrl-btn ctrl-btn--toggle" type="button" aria-pressed="true">
+            Autorota
+          </button>
+          <button id="s3d-reset" class="ctrl-btn" type="button">Reset</button>
+        </div>
+        <div id="s3d-strip" class="modal-strip modal-strip--thumbs" aria-label="Render disponibili"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

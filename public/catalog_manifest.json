@@ -1,0 +1,2917 @@
+{
+  "title": "LAB Catalogo 2026",
+  "subtitle": "Controtelai, Monoblocchi Termo-Iso, Componenti e Prodotti Finiti",
+  "company": "LAB Bittolo S.r.l.",
+  "generated_at": "2026-12-19T10:11:51.442700+00:00",
+  "source_pdf": "LAB_Catalogo2026_stampa_3mm.pdf",
+  "page_count": 52,
+  "page_size": {
+    "width": 1489,
+    "height": 2106,
+    "aspect_ratio": 0.707
+  },
+  "cad_count": 93,
+  "render_count": 46,
+  "render_model_count": 0,
+  "renders": [
+    {
+      "id": "ct-nuovi-300.520",
+      "file": "renders/ct_nuovi-300.520.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 520",
+      "source_file": "ct/nuovi-300.520.psd",
+      "width": 627,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.521",
+      "file": "renders/ct_nuovi-300.521.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 521",
+      "source_file": "ct/nuovi-300.521.psd",
+      "width": 631,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.522",
+      "file": "renders/ct_nuovi-300.522.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 522",
+      "source_file": "ct/nuovi-300.522.psd",
+      "width": 660,
+      "height": 1390,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.523",
+      "file": "renders/ct_nuovi-300.523.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 523",
+      "source_file": "ct/nuovi-300.523.psd",
+      "width": 691,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.524",
+      "file": "renders/ct_nuovi-300.524.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 524",
+      "source_file": "ct/nuovi-300.524.psd",
+      "width": 632,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.525",
+      "file": "renders/ct_nuovi-300.525.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 525",
+      "source_file": "ct/nuovi-300.525.psd",
+      "width": 660,
+      "height": 1394,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.526",
+      "file": "renders/ct_nuovi-300.526.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 526",
+      "source_file": "ct/nuovi-300.526.psd",
+      "width": 647,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.527",
+      "file": "renders/ct_nuovi-300.527.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 527",
+      "source_file": "ct/nuovi-300.527.psd",
+      "width": 612,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.528",
+      "file": "renders/ct_nuovi-300.528.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 528",
+      "source_file": "ct/nuovi-300.528.psd",
+      "width": 642,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.529",
+      "file": "renders/ct_nuovi-300.529.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 529",
+      "source_file": "ct/nuovi-300.529.psd",
+      "width": 692,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.530",
+      "file": "renders/ct_nuovi-300.530.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 530",
+      "source_file": "ct/nuovi-300.530.psd",
+      "width": 632,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.531",
+      "file": "renders/ct_nuovi-300.531.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 531",
+      "source_file": "ct/nuovi-300.531.psd",
+      "width": 660,
+      "height": 1394,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.541",
+      "file": "renders/ct_nuovi-300.541.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 541",
+      "source_file": "ct/nuovi-300.541.psd",
+      "width": 687,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.542",
+      "file": "renders/ct_nuovi-300.542.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 542",
+      "source_file": "ct/nuovi-300.542.psd",
+      "width": 691,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.543",
+      "file": "renders/ct_nuovi-300.543.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 543",
+      "source_file": "ct/nuovi-300.543.psd",
+      "width": 718,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.544",
+      "file": "renders/ct_nuovi-300.544.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 544",
+      "source_file": "ct/nuovi-300.544.psd",
+      "width": 1040,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.545",
+      "file": "renders/ct_nuovi-300.545.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 545",
+      "source_file": "ct/nuovi-300.545.psd",
+      "width": 944,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "ct-nuovi-300.546",
+      "file": "renders/ct_nuovi-300.546.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Controtelai",
+      "label": "CT · Vista 546",
+      "source_file": "ct/nuovi-300.546.psd",
+      "width": 944,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "main-esempio-render",
+      "file": "renders/main_esempio-render.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Spaccato Termo-Iso (Esempio)",
+      "source_file": "esempio-render.tif",
+      "width": 649,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.493",
+      "file": "renders/termo_iso_nuovi-300.493.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 493",
+      "source_file": "termo iso/nuovi-300.493.psd",
+      "width": 708,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.494",
+      "file": "renders/termo_iso_nuovi-300.494.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 494",
+      "source_file": "termo iso/nuovi-300.494.psd",
+      "width": 714,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.495",
+      "file": "renders/termo_iso_nuovi-300.495.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 495",
+      "source_file": "termo iso/nuovi-300.495.psd",
+      "width": 748,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.496",
+      "file": "renders/termo_iso_nuovi-300.496.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 496",
+      "source_file": "termo iso/nuovi-300.496.psd",
+      "width": 620,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.497",
+      "file": "renders/termo_iso_nuovi-300.497.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 497",
+      "source_file": "termo iso/nuovi-300.497.psd",
+      "width": 641,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.498",
+      "file": "renders/termo_iso_nuovi-300.498.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 498",
+      "source_file": "termo iso/nuovi-300.498.psd",
+      "width": 663,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.499",
+      "file": "renders/termo_iso_nuovi-300.499.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 499",
+      "source_file": "termo iso/nuovi-300.499.psd",
+      "width": 615,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.500",
+      "file": "renders/termo_iso_nuovi-300.500.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 500",
+      "source_file": "termo iso/nuovi-300.500.psd",
+      "width": 634,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.501",
+      "file": "renders/termo_iso_nuovi-300.501.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 501",
+      "source_file": "termo iso/nuovi-300.501.psd",
+      "width": 654,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.502",
+      "file": "renders/termo_iso_nuovi-300.502.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 502",
+      "source_file": "termo iso/nuovi-300.502.psd",
+      "width": 707,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.503",
+      "file": "renders/termo_iso_nuovi-300.503.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 503",
+      "source_file": "termo iso/nuovi-300.503.psd",
+      "width": 714,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.504",
+      "file": "renders/termo_iso_nuovi-300.504.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 504",
+      "source_file": "termo iso/nuovi-300.504.psd",
+      "width": 750,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.505",
+      "file": "renders/termo_iso_nuovi-300.505.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 505",
+      "source_file": "termo iso/nuovi-300.505.psd",
+      "width": 711,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.506",
+      "file": "renders/termo_iso_nuovi-300.506.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 506",
+      "source_file": "termo iso/nuovi-300.506.psd",
+      "width": 714,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.507",
+      "file": "renders/termo_iso_nuovi-300.507.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 507",
+      "source_file": "termo iso/nuovi-300.507.psd",
+      "width": 747,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.508",
+      "file": "renders/termo_iso_nuovi-300.508.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 508",
+      "source_file": "termo iso/nuovi-300.508.psd",
+      "width": 645,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.509",
+      "file": "renders/termo_iso_nuovi-300.509.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 509",
+      "source_file": "termo iso/nuovi-300.509.psd",
+      "width": 681,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.510",
+      "file": "renders/termo_iso_nuovi-300.510.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 510",
+      "source_file": "termo iso/nuovi-300.510.psd",
+      "width": 709,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.511",
+      "file": "renders/termo_iso_nuovi-300.511.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 511",
+      "source_file": "termo iso/nuovi-300.511.psd",
+      "width": 652,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.512",
+      "file": "renders/termo_iso_nuovi-300.512.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 512",
+      "source_file": "termo iso/nuovi-300.512.psd",
+      "width": 675,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.513",
+      "file": "renders/termo_iso_nuovi-300.513.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 513",
+      "source_file": "termo iso/nuovi-300.513.psd",
+      "width": 709,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.514",
+      "file": "renders/termo_iso_nuovi-300.514.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 514",
+      "source_file": "termo iso/nuovi-300.514.psd",
+      "width": 638,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.515",
+      "file": "renders/termo_iso_nuovi-300.515.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 515",
+      "source_file": "termo iso/nuovi-300.515.psd",
+      "width": 605,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.516",
+      "file": "renders/termo_iso_nuovi-300.516.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 516",
+      "source_file": "termo iso/nuovi-300.516.psd",
+      "width": 629,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.517",
+      "file": "renders/termo_iso_nuovi-300.517.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 517",
+      "source_file": "termo iso/nuovi-300.517.psd",
+      "width": 638,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.518",
+      "file": "renders/termo_iso_nuovi-300.518.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 518",
+      "source_file": "termo iso/nuovi-300.518.psd",
+      "width": 605,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "termo_iso-nuovi-300.519",
+      "file": "renders/termo_iso_nuovi-300.519.webp",
+      "type": "image",
+      "format": "webp",
+      "category": "Monoblocchi Termo-Iso",
+      "label": "Termo-Iso · Vista 519",
+      "source_file": "termo iso/nuovi-300.519.psd",
+      "width": 629,
+      "height": 1400,
+      "has_alpha": true,
+      "pages": [
+        17,
+        18,
+        19,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        34,
+        35
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "section": "Introduzione",
+      "label": "Copertina",
+      "image": "pages/page_001.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 2,
+      "section": "Introduzione",
+      "label": "Citazione",
+      "image": "pages/page_002.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 3,
+      "section": "Introduzione",
+      "label": "Chi siamo",
+      "image": "pages/page_003.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 4,
+      "section": "Introduzione",
+      "label": "Apertura Indice",
+      "image": "pages/page_004.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 5,
+      "section": "Introduzione",
+      "label": "Indice generale",
+      "image": "pages/page_005.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 6,
+      "section": "Controtelai",
+      "label": "Separatore Controtelai",
+      "image": "pages/page_006.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 7,
+      "section": "Controtelai",
+      "label": "Indice Controtelai",
+      "image": "pages/page_007.webp",
+      "drawings": [],
+      "renders": [
+        "ct-nuovi-300.520",
+        "ct-nuovi-300.521",
+        "ct-nuovi-300.522",
+        "ct-nuovi-300.523",
+        "ct-nuovi-300.524",
+        "ct-nuovi-300.525",
+        "ct-nuovi-300.526",
+        "ct-nuovi-300.527",
+        "ct-nuovi-300.528",
+        "ct-nuovi-300.529",
+        "ct-nuovi-300.530",
+        "ct-nuovi-300.531",
+        "ct-nuovi-300.541",
+        "ct-nuovi-300.542",
+        "ct-nuovi-300.543",
+        "ct-nuovi-300.544",
+        "ct-nuovi-300.545",
+        "ct-nuovi-300.546"
+      ]
+    },
+    {
+      "page_number": 8,
+      "section": "Controtelai",
+      "label": "CT a spalla dritta — Sezioni",
+      "image": "pages/page_008.webp",
+      "drawings": [
+        {
+          "id": "cad_001_ct_dritta_sez._oriz",
+          "title": "Ct dritta sez. oriz",
+          "source_file": "cad_001_Ct dritta sez. oriz.ai",
+          "file": "drawings/cad_001_ct_dritta_sez._oriz.png",
+          "width": 2126,
+          "height": 981,
+          "dpi": 300,
+          "scale_pct": 99.25
+        },
+        {
+          "id": "cad_002_ct_dritta_sez._vert",
+          "title": "Ct dritta sez. vert",
+          "source_file": "cad_002_Ct dritta sez. vert.ai",
+          "file": "drawings/cad_002_ct_dritta_sez._vert.png",
+          "width": 1305,
+          "height": 1270,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": [
+        "ct-nuovi-300.520",
+        "ct-nuovi-300.521",
+        "ct-nuovi-300.522",
+        "ct-nuovi-300.523",
+        "ct-nuovi-300.524",
+        "ct-nuovi-300.525",
+        "ct-nuovi-300.526",
+        "ct-nuovi-300.527",
+        "ct-nuovi-300.528",
+        "ct-nuovi-300.529",
+        "ct-nuovi-300.530",
+        "ct-nuovi-300.531",
+        "ct-nuovi-300.541",
+        "ct-nuovi-300.542",
+        "ct-nuovi-300.543",
+        "ct-nuovi-300.544",
+        "ct-nuovi-300.545",
+        "ct-nuovi-300.546"
+      ]
+    },
+    {
+      "page_number": 9,
+      "section": "Controtelai",
+      "label": "CT a spalla dritta — Lavorazioni",
+      "image": "pages/page_009.webp",
+      "drawings": [
+        {
+          "id": "cad_003_ct_dritta_supporto",
+          "title": "Ct dritta supporto",
+          "source_file": "cad_003_Ct dritta supporto.ai",
+          "file": "drawings/cad_003_ct_dritta_supporto.png",
+          "width": 434,
+          "height": 770,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_004_ct_dritta_eps",
+          "title": "Ct dritta + EPS",
+          "source_file": "cad_004_Ct dritta + EPS.ai",
+          "file": "drawings/cad_004_ct_dritta_eps.png",
+          "width": 434,
+          "height": 770,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_005_ct_dritta_profilo_l",
+          "title": "Ct dritta profilo L",
+          "source_file": "cad_005_Ct dritta profilo L.ai",
+          "file": "drawings/cad_005_ct_dritta_profilo_l.png",
+          "width": 434,
+          "height": 770,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": [
+        "ct-nuovi-300.520",
+        "ct-nuovi-300.521",
+        "ct-nuovi-300.522",
+        "ct-nuovi-300.523",
+        "ct-nuovi-300.524",
+        "ct-nuovi-300.525",
+        "ct-nuovi-300.526",
+        "ct-nuovi-300.527",
+        "ct-nuovi-300.528",
+        "ct-nuovi-300.529",
+        "ct-nuovi-300.530",
+        "ct-nuovi-300.531",
+        "ct-nuovi-300.541",
+        "ct-nuovi-300.542",
+        "ct-nuovi-300.543",
+        "ct-nuovi-300.544",
+        "ct-nuovi-300.545",
+        "ct-nuovi-300.546"
+      ]
+    },
+    {
+      "page_number": 10,
+      "section": "Controtelai",
+      "label": "CT ad angolo — Sezioni",
+      "image": "pages/page_010.webp",
+      "drawings": [
+        {
+          "id": "cad_006_ct_ad_angolo_sez._oriz",
+          "title": "Ct ad angolo sez. oriz",
+          "source_file": "cad_006_Ct ad angolo sez. oriz.ai",
+          "file": "drawings/cad_006_ct_ad_angolo_sez._oriz.png",
+          "width": 2126,
+          "height": 981,
+          "dpi": 300,
+          "scale_pct": 100.41
+        },
+        {
+          "id": "cad_007_ct_ad_angolo_sez._vert",
+          "title": "Ct ad angolo sez. vert",
+          "source_file": "cad_007_Ct ad angolo sez. vert.ai",
+          "file": "drawings/cad_007_ct_ad_angolo_sez._vert.png",
+          "width": 1305,
+          "height": 1270,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": [
+        "ct-nuovi-300.520",
+        "ct-nuovi-300.521",
+        "ct-nuovi-300.522",
+        "ct-nuovi-300.523",
+        "ct-nuovi-300.524",
+        "ct-nuovi-300.525",
+        "ct-nuovi-300.526",
+        "ct-nuovi-300.527",
+        "ct-nuovi-300.528",
+        "ct-nuovi-300.529",
+        "ct-nuovi-300.530",
+        "ct-nuovi-300.531",
+        "ct-nuovi-300.541",
+        "ct-nuovi-300.542",
+        "ct-nuovi-300.543",
+        "ct-nuovi-300.544",
+        "ct-nuovi-300.545",
+        "ct-nuovi-300.546"
+      ]
+    },
+    {
+      "page_number": 11,
+      "section": "Controtelai",
+      "label": "CT ad angolo — Lavorazioni",
+      "image": "pages/page_011.webp",
+      "drawings": [
+        {
+          "id": "cad_008_ct_ad_angolo_supporto",
+          "title": "Ct ad angolo supporto",
+          "source_file": "cad_008_Ct ad angolo supporto.ai",
+          "file": "drawings/cad_008_ct_ad_angolo_supporto.png",
+          "width": 434,
+          "height": 566,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_009_ct_ad_angolo_eps",
+          "title": "Ct ad angolo + EPS",
+          "source_file": "cad_009_Ct ad angolo + EPS.ai",
+          "file": "drawings/cad_009_ct_ad_angolo_eps.png",
+          "width": 434,
+          "height": 566,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_010_ct_ad_angolo_doppio_profilo",
+          "title": "Ct ad angolo doppio profilo",
+          "source_file": "cad_010_Ct ad angolo doppio profilo.ai",
+          "file": "drawings/cad_010_ct_ad_angolo_doppio_profilo.png",
+          "width": 434,
+          "height": 566,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_011_ct_ad_angolo_profilo",
+          "title": "Ct ad angolo profilo",
+          "source_file": "cad_011_Ct ad angolo profilo.ai",
+          "file": "drawings/cad_011_ct_ad_angolo_profilo.png",
+          "width": 434,
+          "height": 566,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": [
+        "ct-nuovi-300.520",
+        "ct-nuovi-300.521",
+        "ct-nuovi-300.522",
+        "ct-nuovi-300.523",
+        "ct-nuovi-300.524",
+        "ct-nuovi-300.525",
+        "ct-nuovi-300.526",
+        "ct-nuovi-300.527",
+        "ct-nuovi-300.528",
+        "ct-nuovi-300.529",
+        "ct-nuovi-300.530",
+        "ct-nuovi-300.531",
+        "ct-nuovi-300.541",
+        "ct-nuovi-300.542",
+        "ct-nuovi-300.543",
+        "ct-nuovi-300.544",
+        "ct-nuovi-300.545",
+        "ct-nuovi-300.546"
+      ]
+    },
+    {
+      "page_number": 12,
+      "section": "Controtelai",
+      "label": "CT per tenda tecnica — Sezioni",
+      "image": "pages/page_012.webp",
+      "drawings": [
+        {
+          "id": "cad_014_ct_tenda_sez._oriz",
+          "title": "Ct tenda sez. oriz.",
+          "source_file": "cad_014_Ct tenda sez. oriz..ai",
+          "file": "drawings/cad_014_ct_tenda_sez._oriz.png",
+          "width": 2126,
+          "height": 981,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_015_ct_tenda_sez._vert",
+          "title": "Ct tenda sez. vert",
+          "source_file": "cad_015_Ct tenda sez. vert.ai",
+          "file": "drawings/cad_015_ct_tenda_sez._vert.png",
+          "width": 1305,
+          "height": 1270,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": [
+        "ct-nuovi-300.520",
+        "ct-nuovi-300.521",
+        "ct-nuovi-300.522",
+        "ct-nuovi-300.523",
+        "ct-nuovi-300.524",
+        "ct-nuovi-300.525",
+        "ct-nuovi-300.526",
+        "ct-nuovi-300.527",
+        "ct-nuovi-300.528",
+        "ct-nuovi-300.529",
+        "ct-nuovi-300.530",
+        "ct-nuovi-300.531",
+        "ct-nuovi-300.541",
+        "ct-nuovi-300.542",
+        "ct-nuovi-300.543",
+        "ct-nuovi-300.544",
+        "ct-nuovi-300.545",
+        "ct-nuovi-300.546"
+      ]
+    },
+    {
+      "page_number": 13,
+      "section": "Controtelai",
+      "label": "CT per tenda tecnica — Lavorazioni",
+      "image": "pages/page_013.webp",
+      "drawings": [
+        {
+          "id": "cad_012_ct_tenda_con_supporto",
+          "title": "Ct tenda con supporto",
+          "source_file": "cad_012_Ct tenda con supporto.ai",
+          "file": "drawings/cad_012_ct_tenda_con_supporto.png",
+          "width": 676,
+          "height": 787,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_013_ct_tenda_con_profilo",
+          "title": "Ct tenda con profilo",
+          "source_file": "cad_013_Ct tenda con profilo.ai",
+          "file": "drawings/cad_013_ct_tenda_con_profilo.png",
+          "width": 676,
+          "height": 787,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_016_ct_tenda_con_sp.4",
+          "title": "Ct tenda con sp.4",
+          "source_file": "cad_016_Ct tenda con sp.4.ai",
+          "file": "drawings/cad_016_ct_tenda_con_sp.4.png",
+          "width": 918,
+          "height": 467,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_017_ct_tenda_con_sp.12",
+          "title": "Ct tenda con sp.12",
+          "source_file": "cad_017_Ct tenda con sp.12.ai",
+          "file": "drawings/cad_017_ct_tenda_con_sp.12.png",
+          "width": 918,
+          "height": 467,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": [
+        "ct-nuovi-300.520",
+        "ct-nuovi-300.521",
+        "ct-nuovi-300.522",
+        "ct-nuovi-300.523",
+        "ct-nuovi-300.524",
+        "ct-nuovi-300.525",
+        "ct-nuovi-300.526",
+        "ct-nuovi-300.527",
+        "ct-nuovi-300.528",
+        "ct-nuovi-300.529",
+        "ct-nuovi-300.530",
+        "ct-nuovi-300.531",
+        "ct-nuovi-300.541",
+        "ct-nuovi-300.542",
+        "ct-nuovi-300.543",
+        "ct-nuovi-300.544",
+        "ct-nuovi-300.545",
+        "ct-nuovi-300.546"
+      ]
+    },
+    {
+      "page_number": 14,
+      "section": "Controtelai",
+      "label": "Listello taglio termico",
+      "image": "pages/page_014.webp",
+      "drawings": [
+        {
+          "id": "cad_018_t.t_scorrevole",
+          "title": "T.T scorrevole",
+          "source_file": "cad_018_T.T scorrevole.ai",
+          "file": "drawings/cad_018_t.t_scorrevole.png",
+          "width": 918,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_019_t.t_fresata",
+          "title": "T.T fresata",
+          "source_file": "cad_019_T.T fresata.ai",
+          "file": "drawings/cad_019_t.t_fresata.png",
+          "width": 918,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_020_t.t_profilo",
+          "title": "T.T profilo",
+          "source_file": "cad_020_T.T profilo.ai",
+          "file": "drawings/cad_020_t.t_profilo.png",
+          "width": 918,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.75
+        },
+        {
+          "id": "cad_021_t.t_classico",
+          "title": "T.T classico",
+          "source_file": "cad_021_T.T classico.ai",
+          "file": "drawings/cad_021_t.t_classico.png",
+          "width": 918,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 15,
+      "section": "Controtelai",
+      "label": "Fori edili",
+      "image": "pages/page_015.webp",
+      "drawings": [
+        {
+          "id": "cad_022_ct_obl_foro_edile",
+          "title": "Ct oblò foro edile",
+          "source_file": "cad_022_Ct oblò foro edile.ai",
+          "file": "drawings/cad_022_ct_obl_foro_edile.png",
+          "width": 676,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.53
+        },
+        {
+          "id": "cad_023_ct_ad_arco_ribassato_foro_edile",
+          "title": "Ct ad arco ribassato foro edile",
+          "source_file": "cad_023_Ct ad arco ribassato foro edile.ai",
+          "file": "drawings/cad_023_ct_ad_arco_ribassato_foro_edile.png",
+          "width": 676,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.13
+        },
+        {
+          "id": "cad_024_ct_ad_arco_reale_foro_edile",
+          "title": "Ct ad arco reale foro edile",
+          "source_file": "cad_024_Ct ad arco reale foro edile.ai",
+          "file": "drawings/cad_024_ct_ad_arco_reale_foro_edile.png",
+          "width": 676,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_025_ct_tenda_foro_edile",
+          "title": "Ct tenda foro edile",
+          "source_file": "cad_025_Ct tenda foro edile.ai",
+          "file": "drawings/cad_025_ct_tenda_foro_edile.png",
+          "width": 676,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_026_ct_ad_angolo_foro_edile",
+          "title": "Ct ad angolo foro edile",
+          "source_file": "cad_026_Ct ad angolo foro edile.ai",
+          "file": "drawings/cad_026_ct_ad_angolo_foro_edile.png",
+          "width": 676,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_027_ct_dritta_foro_edile",
+          "title": "Ct dritta foro edile",
+          "source_file": "cad_027_Ct dritta foro edile.ai",
+          "file": "drawings/cad_027_ct_dritta_foro_edile.png",
+          "width": 676,
+          "height": 960,
+          "dpi": 300,
+          "scale_pct": 100.07
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 16,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Separatore Monoblocchi",
+      "image": "pages/page_016.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 17,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Indice Monoblocchi",
+      "image": "pages/page_017.webp",
+      "drawings": [],
+      "renders": [
+        "main-esempio-render",
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 18,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Avvolgibile — Presentazione",
+      "image": "pages/page_018.webp",
+      "drawings": [
+        {
+          "id": "cad_029_termo-iso_avvolg-sez.orizzontale-basic",
+          "title": "Termo-iso avvolg-sez.orizzontale-basic",
+          "source_file": "cad_029_Termo-iso avvolg-sez.orizzontale-basic.ai",
+          "file": "drawings/cad_029_termo-iso_avvolg-sez.orizzontale-basic.png",
+          "width": 726,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 256.56
+        },
+        {
+          "id": "cad_030_termo-iso_avvolg-sez.verticale",
+          "title": "Termo-iso avvolg-sez.verticale",
+          "source_file": "cad_030_Termo-iso avvolg-sez.verticale.ai",
+          "file": "drawings/cad_030_termo-iso_avvolg-sez.verticale.png",
+          "width": 1209,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 100.66
+        }
+      ],
+      "renders": [
+        "main-esempio-render",
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 19,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Avvolgibile — Sezione orizzontale",
+      "image": "pages/page_019.webp",
+      "drawings": [
+        {
+          "id": "cad_028_termo-iso_avvolg-sez.orizzontale",
+          "title": "Termo-iso avvolg-sez.orizzontale",
+          "source_file": "cad_028_Termo-iso avvolg-sez.orizzontale.ai",
+          "file": "drawings/cad_028_termo-iso_avvolg-sez.orizzontale.png",
+          "width": 2126,
+          "height": 1542,
+          "dpi": 300,
+          "scale_pct": 100.87
+        }
+      ],
+      "renders": [
+        "main-esempio-render",
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 20,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Avvolgibile — Guide e spessori",
+      "image": "pages/page_020.webp",
+      "drawings": [
+        {
+          "id": "cad_031_termo-iso_avvolg-guide_aletta_9",
+          "title": "Termo-iso avvolg-guide aletta 9",
+          "source_file": "cad_031_Termo-iso avvolg-guide aletta 9.ai",
+          "file": "drawings/cad_031_termo-iso_avvolg-guide_aletta_9.png",
+          "width": 918,
+          "height": 444,
+          "dpi": 300,
+          "scale_pct": 100.6
+        },
+        {
+          "id": "cad_032_termo-iso_avvolg-guide_aletta_14",
+          "title": "Termo-iso avvolg-guide aletta 14",
+          "source_file": "cad_032_Termo-iso avvolg-guide aletta 14.ai",
+          "file": "drawings/cad_032_termo-iso_avvolg-guide_aletta_14.png",
+          "width": 918,
+          "height": 444,
+          "dpi": 300,
+          "scale_pct": 100.6
+        },
+        {
+          "id": "cad_033_termo-iso_avvolg-guide_aletta_t_9",
+          "title": "Termo-iso avvolg-guide aletta \"T\" 9",
+          "source_file": "cad_033_Termo-iso avvolg-guide aletta \"T\" 9.ai",
+          "file": "drawings/cad_033_termo-iso_avvolg-guide_aletta_t_9.png",
+          "width": 918,
+          "height": 444,
+          "dpi": 300,
+          "scale_pct": 101.1
+        },
+        {
+          "id": "cad_034_termo-iso_avvolg-guide_aletta_t_14",
+          "title": "Termo-iso avvolg-guide aletta \"T\" 14",
+          "source_file": "cad_034_Termo-iso avvolg-guide aletta \"T\" 14.ai",
+          "file": "drawings/cad_034_termo-iso_avvolg-guide_aletta_t_14.png",
+          "width": 918,
+          "height": 444,
+          "dpi": 300,
+          "scale_pct": 101.71
+        },
+        {
+          "id": "cad_035_spessori_disponibili",
+          "title": "Spessori Disponibili",
+          "source_file": "cad_035_Spessori Disponibili.ai",
+          "file": "drawings/cad_035_spessori_disponibili.png",
+          "width": 2126,
+          "height": 1004,
+          "dpi": 300,
+          "scale_pct": 100.08
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 21,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Avvolgibile — Foro grezzo",
+      "image": "pages/page_021.webp",
+      "drawings": [
+        {
+          "id": "cad_036_termo-iso_avvolg-forogrezzo",
+          "title": "Termo-iso avvolg-forogrezzo",
+          "source_file": "cad_036_Termo-iso avvolg-forogrezzo.ai",
+          "file": "drawings/cad_036_termo-iso_avvolg-forogrezzo.png",
+          "width": 2126,
+          "height": 2621,
+          "dpi": 300,
+          "scale_pct": 158.37
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 22,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Frangisole — Presentazione",
+      "image": "pages/page_022.webp",
+      "drawings": [
+        {
+          "id": "cad_038_termo-iso_frangisole-sez.orizzontale-basic",
+          "title": "Termo-iso frangisole-sez.orizzontale-basic",
+          "source_file": "cad_038_Termo-iso frangisole-sez.orizzontale-basic.ai",
+          "file": "drawings/cad_038_termo-iso_frangisole-sez.orizzontale-basic.png",
+          "width": 726,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 258.4
+        },
+        {
+          "id": "cad_039_termo-iso_frangisole-sez._verticale",
+          "title": "Termo-iso frangisole-sez. verticale",
+          "source_file": "cad_039_Termo-iso frangisole-sez. verticale.ai",
+          "file": "drawings/cad_039_termo-iso_frangisole-sez._verticale.png",
+          "width": 1209,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 102.21
+        }
+      ],
+      "renders": [
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 23,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Frangisole — Sezione orizzontale",
+      "image": "pages/page_023.webp",
+      "drawings": [
+        {
+          "id": "cad_037_termo-iso_frangisole-sez.orizzontale",
+          "title": "Termo-iso frangisole-sez.orizzontale",
+          "source_file": "cad_037_Termo-iso frangisole-sez.orizzontale.ai",
+          "file": "drawings/cad_037_termo-iso_frangisole-sez.orizzontale.png",
+          "width": 2126,
+          "height": 1542,
+          "dpi": 300,
+          "scale_pct": 100.3
+        }
+      ],
+      "renders": [
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 24,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Frangisole — Guide e spessori",
+      "image": "pages/page_024.webp",
+      "drawings": [
+        {
+          "id": "cad_040_spessori_disponibili",
+          "title": "Spessori Disponibili",
+          "source_file": "cad_040_Spessori Disponibili.ai",
+          "file": "drawings/cad_040_spessori_disponibili.png",
+          "width": 2126,
+          "height": 1004,
+          "dpi": 300,
+          "scale_pct": 100.08
+        },
+        {
+          "id": "cad_042_termo-iso_franfgisole-guide_cordina",
+          "title": "Termo-iso franfgisole-guide cordina",
+          "source_file": "cad_042_Termo-iso franfgisole-guide cordina.ai",
+          "file": "drawings/cad_042_termo-iso_franfgisole-guide_cordina.png",
+          "width": 1095,
+          "height": 829,
+          "dpi": 300,
+          "scale_pct": 103.28
+        },
+        {
+          "id": "cad_043_termo-iso_franfgisole-guide_catena",
+          "title": "Termo-iso franfgisole-guide catena",
+          "source_file": "cad_043_Termo-iso franfgisole-guide catena.ai",
+          "file": "drawings/cad_043_termo-iso_franfgisole-guide_catena.png",
+          "width": 1159,
+          "height": 829,
+          "dpi": 300,
+          "scale_pct": 100.78
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 25,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Frangisole — Foro grezzo",
+      "image": "pages/page_025.webp",
+      "drawings": [
+        {
+          "id": "cad_041_termo-iso_frangisole-forogrezzo",
+          "title": "Termo-iso frangisole-forogrezzo",
+          "source_file": "cad_041_Termo-iso frangisole-forogrezzo.ai",
+          "file": "drawings/cad_041_termo-iso_frangisole-forogrezzo.png",
+          "width": 2126,
+          "height": 2621,
+          "dpi": 300,
+          "scale_pct": 148.55
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 26,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Tenda tecnica — Presentazione",
+      "image": "pages/page_026.webp",
+      "drawings": [
+        {
+          "id": "cad_045_termo-iso_tenda-sez.orizzontale-basic",
+          "title": "Termo-iso tenda-sez.orizzontale-basic",
+          "source_file": "cad_045_Termo-iso tenda-sez.orizzontale-basic.ai",
+          "file": "drawings/cad_045_termo-iso_tenda-sez.orizzontale-basic.png",
+          "width": 726,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 256.94
+        },
+        {
+          "id": "cad_046_termo-iso_tenda-sez._verticale",
+          "title": "Termo-iso tenda-sez. verticale",
+          "source_file": "cad_046_Termo-iso tenda-sez. verticale.ai",
+          "file": "drawings/cad_046_termo-iso_tenda-sez._verticale.png",
+          "width": 1209,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": [
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 27,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Tenda tecnica — Sezione orizzontale",
+      "image": "pages/page_027.webp",
+      "drawings": [
+        {
+          "id": "cad_044_termo-iso_tenda-sez.orizzontale",
+          "title": "Termo-iso tenda-sez.orizzontale",
+          "source_file": "cad_044_Termo-iso tenda-sez.orizzontale.ai",
+          "file": "drawings/cad_044_termo-iso_tenda-sez.orizzontale.png",
+          "width": 2126,
+          "height": 1542,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": [
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 28,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Tenda tecnica — Guide e spessori",
+      "image": "pages/page_028.webp",
+      "drawings": [
+        {
+          "id": "cad_047_spessori_disponibili",
+          "title": "Spessori Disponibili",
+          "source_file": "cad_047_Spessori Disponibili.ai",
+          "file": "drawings/cad_047_spessori_disponibili.png",
+          "width": 2126,
+          "height": 1004,
+          "dpi": 300,
+          "scale_pct": 100.08
+        },
+        {
+          "id": "cad_049_termo-iso_tenda-guide_luce",
+          "title": "Termo-iso tenda-guide luce",
+          "source_file": "cad_049_Termo-iso tenda-guide luce.ai",
+          "file": "drawings/cad_049_termo-iso_tenda-guide_luce.png",
+          "width": 676,
+          "height": 1054,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_050_termo-iso_tenda-guide_incasso",
+          "title": "Termo-iso tenda-guide incasso",
+          "source_file": "cad_050_Termo-iso tenda-guide incasso.ai",
+          "file": "drawings/cad_050_termo-iso_tenda-guide_incasso.png",
+          "width": 1159,
+          "height": 1054,
+          "dpi": 300,
+          "scale_pct": 103.21
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 29,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Tenda tecnica — Foro grezzo",
+      "image": "pages/page_029.webp",
+      "drawings": [
+        {
+          "id": "cad_048_termo-iso_tenda-forogrezzo",
+          "title": "Termo-iso tenda-forogrezzo",
+          "source_file": "cad_048_Termo-iso tenda-forogrezzo.ai",
+          "file": "drawings/cad_048_termo-iso_tenda-forogrezzo.png",
+          "width": 2126,
+          "height": 2621,
+          "dpi": 300,
+          "scale_pct": 150.08
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 30,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Scuro a cardine — Presentazione",
+      "image": "pages/page_030.webp",
+      "drawings": [
+        {
+          "id": "cad_051_termo-iso_scurocardine-spalla",
+          "title": "Termo-iso scurocardine-spalla",
+          "source_file": "cad_051_Termo-iso scurocardine-spalla.ai",
+          "file": "drawings/cad_051_termo-iso_scurocardine-spalla.png",
+          "width": 676,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 256.89
+        },
+        {
+          "id": "cad_052_termo-iso_scurocardine-sez.verticale",
+          "title": "Termo-iso scurocardine-sez.verticale",
+          "source_file": "cad_052_Termo-iso scurocardine-sez.verticale.ai",
+          "file": "drawings/cad_052_termo-iso_scurocardine-sez.verticale.png",
+          "width": 1401,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 100.17
+        }
+      ],
+      "renders": [
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 31,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Scuro a cardine — Sezione orizzontale",
+      "image": "pages/page_031.webp",
+      "drawings": [
+        {
+          "id": "cad_053_termo-iso_scurocardine-sez.orizzontale",
+          "title": "Termo-iso scurocardine-sez.orizzontale",
+          "source_file": "cad_053_Termo-iso scurocardine-sez.orizzontale.ai",
+          "file": "drawings/cad_053_termo-iso_scurocardine-sez.orizzontale.png",
+          "width": 2126,
+          "height": 1542,
+          "dpi": 300,
+          "scale_pct": 100.73
+        }
+      ],
+      "renders": [
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 32,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Scuro a cardine — Dettagli e spessori",
+      "image": "pages/page_032.webp",
+      "drawings": [
+        {
+          "id": "cad_054_spessori_disponibili",
+          "title": "Spessori Disponibili",
+          "source_file": "cad_054_Spessori Disponibili.ai",
+          "file": "drawings/cad_054_spessori_disponibili.png",
+          "width": 2126,
+          "height": 1004,
+          "dpi": 300,
+          "scale_pct": 100.08
+        },
+        {
+          "id": "cad_056_termo-iso_scurocardine_dettaglio-traverso",
+          "title": "Termo-iso scurocardine dettaglio-traverso",
+          "source_file": "cad_056_Termo-iso scurocardine dettaglio-traverso.ai",
+          "file": "drawings/cad_056_termo-iso_scurocardine_dettaglio-traverso.png",
+          "width": 1041,
+          "height": 933,
+          "dpi": 300,
+          "scale_pct": 100.0
+        },
+        {
+          "id": "cad_057_termo-iso_scurocardine_dettaglio-spalla",
+          "title": "Termo-iso scurocardine dettaglio-spalla",
+          "source_file": "cad_057_Termo-iso scurocardine dettaglio-spalla.ai",
+          "file": "drawings/cad_057_termo-iso_scurocardine_dettaglio-spalla.png",
+          "width": 1041,
+          "height": 933,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 33,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Scuro a cardine — Foro grezzo",
+      "image": "pages/page_033.webp",
+      "drawings": [
+        {
+          "id": "cad_055_termo-iso_scurocardine-forogrezzo",
+          "title": "Termo-iso scurocardine-forogrezzo",
+          "source_file": "cad_055_Termo-iso scurocardine-forogrezzo.ai",
+          "file": "drawings/cad_055_termo-iso_scurocardine-forogrezzo.png",
+          "width": 2126,
+          "height": 2621,
+          "dpi": 300,
+          "scale_pct": 150.26
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 34,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Scuro a telaio — Presentazione",
+      "image": "pages/page_034.webp",
+      "drawings": [
+        {
+          "id": "cad_058_termo-iso_scurotelaio-spalla",
+          "title": "Termo-iso scurotelaio-spalla",
+          "source_file": "cad_058_Termo-iso scurotelaio-spalla.ai",
+          "file": "drawings/cad_058_termo-iso_scurotelaio-spalla.png",
+          "width": 676,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 263.84
+        },
+        {
+          "id": "cad_059_termo-iso_scurotelaio-sez.verticale",
+          "title": "Termo-iso scurotelaio-sez.verticale",
+          "source_file": "cad_059_Termo-iso scurotelaio-sez.verticale.ai",
+          "file": "drawings/cad_059_termo-iso_scurotelaio-sez.verticale.png",
+          "width": 1401,
+          "height": 1707,
+          "dpi": 300,
+          "scale_pct": 100.0
+        }
+      ],
+      "renders": [
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 35,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Scuro a telaio — Sezione orizzontale",
+      "image": "pages/page_035.webp",
+      "drawings": [
+        {
+          "id": "cad_060_termo-iso_scurotelaio-sez.orizzontale",
+          "title": "Termo-iso scurotelaio-sez.orizzontale",
+          "source_file": "cad_060_Termo-iso scurotelaio-sez.orizzontale.ai",
+          "file": "drawings/cad_060_termo-iso_scurotelaio-sez.orizzontale.png",
+          "width": 2126,
+          "height": 1542,
+          "dpi": 300,
+          "scale_pct": 100.38
+        }
+      ],
+      "renders": [
+        "termo_iso-nuovi-300.493",
+        "termo_iso-nuovi-300.494",
+        "termo_iso-nuovi-300.495",
+        "termo_iso-nuovi-300.496",
+        "termo_iso-nuovi-300.497",
+        "termo_iso-nuovi-300.498",
+        "termo_iso-nuovi-300.499",
+        "termo_iso-nuovi-300.500",
+        "termo_iso-nuovi-300.501",
+        "termo_iso-nuovi-300.502",
+        "termo_iso-nuovi-300.503",
+        "termo_iso-nuovi-300.504",
+        "termo_iso-nuovi-300.505",
+        "termo_iso-nuovi-300.506",
+        "termo_iso-nuovi-300.507",
+        "termo_iso-nuovi-300.508",
+        "termo_iso-nuovi-300.509",
+        "termo_iso-nuovi-300.510",
+        "termo_iso-nuovi-300.511",
+        "termo_iso-nuovi-300.512",
+        "termo_iso-nuovi-300.513",
+        "termo_iso-nuovi-300.514",
+        "termo_iso-nuovi-300.515",
+        "termo_iso-nuovi-300.516",
+        "termo_iso-nuovi-300.517",
+        "termo_iso-nuovi-300.518",
+        "termo_iso-nuovi-300.519"
+      ]
+    },
+    {
+      "page_number": 36,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Scuro a telaio — Dettagli e spessori",
+      "image": "pages/page_036.webp",
+      "drawings": [
+        {
+          "id": "cad_061_termo-iso_scurotelaio_dettaglio",
+          "title": "Termo-iso scurotelaio dettaglio",
+          "source_file": "cad_061_Termo-iso scurotelaio dettaglio.ai",
+          "file": "drawings/cad_061_termo-iso_scurotelaio_dettaglio.png",
+          "width": 1159,
+          "height": 720,
+          "dpi": 300,
+          "scale_pct": 111.74
+        },
+        {
+          "id": "cad_062_spessori_disponibili",
+          "title": "Spessori Disponibili",
+          "source_file": "cad_062_Spessori Disponibili.ai",
+          "file": "drawings/cad_062_spessori_disponibili.png",
+          "width": 2126,
+          "height": 1004,
+          "dpi": 300,
+          "scale_pct": 100.08
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 37,
+      "section": "Monoblocchi Termo-Iso",
+      "label": "Scuro a telaio — Foro grezzo",
+      "image": "pages/page_037.webp",
+      "drawings": [
+        {
+          "id": "cad_063_termo-iso_scurotelaio-forogrezzo",
+          "title": "Termo-iso scurotelaio-forogrezzo",
+          "source_file": "cad_063_Termo-iso scurotelaio-forogrezzo.ai",
+          "file": "drawings/cad_063_termo-iso_scurotelaio-forogrezzo.png",
+          "width": 2126,
+          "height": 2621,
+          "dpi": 300,
+          "scale_pct": 156.81
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 38,
+      "section": "Componenti",
+      "label": "Separatore Componenti",
+      "image": "pages/page_038.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 39,
+      "section": "Componenti",
+      "label": "Indice Componenti",
+      "image": "pages/page_039.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 40,
+      "section": "Componenti",
+      "label": "Cassonetto avvolgibile",
+      "image": "pages/page_040.webp",
+      "drawings": [
+        {
+          "id": "cad_064_casson.250_x_h.250",
+          "title": "Casson.250 x h.250",
+          "source_file": "cad_064_Casson.250 x h.250.pdf",
+          "file": "drawings/cad_064_casson.250_x_h.250.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 29.31
+        },
+        {
+          "id": "cad_065_casson.367_x_h.250",
+          "title": "Casson.367 x h.250",
+          "source_file": "cad_065_Casson.367 x h.250.pdf",
+          "file": "drawings/cad_065_casson.367_x_h.250.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 30.6
+        },
+        {
+          "id": "cad_066_casson.347_x_h.297",
+          "title": "Casson.347 x h.297",
+          "source_file": "cad_066_Casson.347 x h.297.pdf",
+          "file": "drawings/cad_066_casson.347_x_h.297.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 33.09
+        },
+        {
+          "id": "cad_067_casson.367_x_h.297",
+          "title": "Casson.367 x h.297",
+          "source_file": "cad_067_Casson.367 x h.297.pdf",
+          "file": "drawings/cad_067_casson.367_x_h.297.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 34.43
+        },
+        {
+          "id": "cad_068_casson.297_x_h.297",
+          "title": "Casson.297 x h.297",
+          "source_file": "cad_068_Casson.297 x h.297.pdf",
+          "file": "drawings/cad_068_casson.297_x_h.297.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 30.44
+        },
+        {
+          "id": "cad_069_casson._ad_l",
+          "title": "Casson. ad L",
+          "source_file": "cad_069_Casson. ad L.pdf",
+          "file": "drawings/cad_069_casson._ad_l.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 26.67
+        },
+        {
+          "id": "cad_070_casson._acustic",
+          "title": "Casson. ACUSTIC+",
+          "source_file": "cad_070_Casson. ACUSTIC+.pdf",
+          "file": "drawings/cad_070_casson._acustic.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 29.13
+        },
+        {
+          "id": "cad_071_casson.maggiorato",
+          "title": "Casson.Maggiorato",
+          "source_file": "cad_071_Casson.Maggiorato.pdf",
+          "file": "drawings/cad_071_casson.maggiorato.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 26.53
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 41,
+      "section": "Componenti",
+      "label": "Cassonetto — Ispezioni",
+      "image": "pages/page_041.webp",
+      "drawings": [
+        {
+          "id": "cad_072_isp.frontale_cielino",
+          "title": "Isp.frontale cielino",
+          "source_file": "cad_072_Isp.frontale cielino.pdf",
+          "file": "drawings/cad_072_isp.frontale_cielino.png",
+          "width": 2315,
+          "height": 1957,
+          "dpi": 300,
+          "scale_pct": 38.47
+        },
+        {
+          "id": "cad_073_isp.esterna_cielino",
+          "title": "Isp.esterna cielino",
+          "source_file": "cad_073_Isp.esterna cielino.pdf",
+          "file": "drawings/cad_073_isp.esterna_cielino.png",
+          "width": 2329,
+          "height": 1891,
+          "dpi": 300,
+          "scale_pct": 37.85
+        },
+        {
+          "id": "cad_074_casson._pers2",
+          "title": "Casson. pers2",
+          "source_file": "cad_074_Casson. pers2.pdf",
+          "file": "drawings/cad_074_casson._pers2.png",
+          "width": 2291,
+          "height": 2046,
+          "dpi": 300,
+          "scale_pct": 35.14
+        },
+        {
+          "id": "cad_075_casson._pers1",
+          "title": "Casson. pers1",
+          "source_file": "cad_075_Casson. pers1.pdf",
+          "file": "drawings/cad_075_casson._pers1.png",
+          "width": 2303,
+          "height": 1938,
+          "dpi": 300,
+          "scale_pct": 35.63
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 42,
+      "section": "Componenti",
+      "label": "Cassonetto frangisole",
+      "image": "pages/page_042.webp",
+      "drawings": [
+        {
+          "id": "cad_078_casson.frangisole2",
+          "title": "Casson.Frangisole2",
+          "source_file": "cad_078_Casson.Frangisole2.pdf",
+          "file": "drawings/cad_078_casson.frangisole2.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 48.97
+        },
+        {
+          "id": "cad_079_casson.frangisole1",
+          "title": "Casson.Frangisole1",
+          "source_file": "cad_079_Casson.Frangisole1.pdf",
+          "file": "drawings/cad_079_casson.frangisole1.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 39.95
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 43,
+      "section": "Componenti",
+      "label": "Cassonetto tenda tecnica",
+      "image": "pages/page_043.webp",
+      "drawings": [
+        {
+          "id": "cad_076_casson.tenda2",
+          "title": "Casson.Tenda2",
+          "source_file": "cad_076_Casson.Tenda2.pdf",
+          "file": "drawings/cad_076_casson.tenda2.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 54.85
+        },
+        {
+          "id": "cad_077_casson.tenda1",
+          "title": "Casson.Tenda1",
+          "source_file": "cad_077_Casson.Tenda1.pdf",
+          "file": "drawings/cad_077_casson.tenda1.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 43.18
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 44,
+      "section": "Componenti",
+      "label": "Sottobancale e sottosoglia",
+      "image": "pages/page_044.webp",
+      "drawings": [
+        {
+          "id": "cad_082_componenti_sottosoglia_frontale",
+          "title": "Componenti sottosoglia frontale",
+          "source_file": "cad_082_Componenti_sottosoglia frontale.pdf",
+          "file": "drawings/cad_082_componenti_sottosoglia_frontale.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 48.08
+        },
+        {
+          "id": "cad_083_componenti_sottobancale_profilo",
+          "title": "Componenti sottobancale profilo",
+          "source_file": "cad_083_Componenti_sottobancale profilo.pdf",
+          "file": "drawings/cad_083_componenti_sottobancale_profilo.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 46.05
+        },
+        {
+          "id": "cad_084_componenti_sottobancale_frontale",
+          "title": "Componenti sottobancale frontale",
+          "source_file": "cad_084_Componenti_sottobancale frontale.pdf",
+          "file": "drawings/cad_084_componenti_sottobancale_frontale.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 46.25
+        },
+        {
+          "id": "cad_085_componenti_sottosoglia_profilo",
+          "title": "Componenti sottosoglia profilo",
+          "source_file": "cad_085_Componenti_sottosoglia profilo.pdf",
+          "file": "drawings/cad_085_componenti_sottosoglia_profilo.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 40.14
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 45,
+      "section": "Componenti",
+      "label": "Contenitore VMC",
+      "image": "pages/page_045.webp",
+      "drawings": [
+        {
+          "id": "cad_080_contenitore_vmc_posizione",
+          "title": "Contenitore VMC posizione",
+          "source_file": "cad_080_Contenitore VMC posizione.pdf",
+          "file": "drawings/cad_080_contenitore_vmc_posizione.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 39.03
+        },
+        {
+          "id": "cad_081_contenitore_vmc",
+          "title": "Contenitore vmc",
+          "source_file": "cad_081_Contenitore vmc.pdf",
+          "file": "drawings/cad_081_contenitore_vmc.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 69.73
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 46,
+      "section": "Prodotti Finiti",
+      "label": "Separatore Prodotti Finiti",
+      "image": "pages/page_046.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 47,
+      "section": "Prodotti Finiti",
+      "label": "Indice Prodotti Finiti",
+      "image": "pages/page_047.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 48,
+      "section": "Prodotti Finiti",
+      "label": "Cassonetto interno — Frontali",
+      "image": "pages/page_048.webp",
+      "drawings": [
+        {
+          "id": "cad_088_prodotti_finiti-frontale_casson._arrestato_49",
+          "title": "Prodotti FINITI-Frontale casson. arrestato[49]",
+          "source_file": "cad_088_Prodotti FINITI-Frontale casson. arrestato[49].pdf",
+          "file": "drawings/cad_088_prodotti_finiti-frontale_casson._arrestato_49.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 42.15
+        },
+        {
+          "id": "cad_089_prodotti_finiti-frontale_casson.a_soffitto_12",
+          "title": "Prodotti FINITI-Frontale casson.a soffitto[12]",
+          "source_file": "cad_089_Prodotti FINITI-Frontale casson.a soffitto[12].pdf",
+          "file": "drawings/cad_089_prodotti_finiti-frontale_casson.a_soffitto_12.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 41.5
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 49,
+      "section": "Prodotti Finiti",
+      "label": "Cassonetto interno — Tipologie",
+      "image": "pages/page_049.webp",
+      "drawings": [
+        {
+          "id": "cad_086_prodotti_finiti-casson._arrestato_70",
+          "title": "Prodotti FINITI-Casson. arrestato[70]",
+          "source_file": "cad_086_Prodotti FINITI-Casson. arrestato[70].pdf",
+          "file": "drawings/cad_086_prodotti_finiti-casson._arrestato_70.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 56.72
+        },
+        {
+          "id": "cad_087_prodotti_finiti-casson._a_soffitto_72",
+          "title": "Prodotti FINITI-Casson. a soffitto[72]",
+          "source_file": "cad_087_Prodotti FINITI-Casson. a soffitto[72].pdf",
+          "file": "drawings/cad_087_prodotti_finiti-casson._a_soffitto_72.png",
+          "width": 2480,
+          "height": 3509,
+          "dpi": 300,
+          "scale_pct": 60.82
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 50,
+      "section": "Prodotti Finiti",
+      "label": "Davanzale interno",
+      "image": "pages/page_050.webp",
+      "drawings": [
+        {
+          "id": "cad_090_prodotti_finiti-davanzale_tipologie_profilo2_87",
+          "title": "Prodotti FINITI-Davanzale tipologie profilo2[87]",
+          "source_file": "cad_090_Prodotti FINITI-Davanzale tipologie profilo2[87].pdf",
+          "file": "drawings/cad_090_prodotti_finiti-davanzale_tipologie_profilo2_87.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 29.06
+        },
+        {
+          "id": "cad_091_prodotti_finiti-davanzale_tipologie_profilo1_53",
+          "title": "Prodotti FINITI-Davanzale tipologie profilo1[53]",
+          "source_file": "cad_091_Prodotti FINITI-Davanzale tipologie profilo1[53].pdf",
+          "file": "drawings/cad_091_prodotti_finiti-davanzale_tipologie_profilo1_53.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 26.77
+        },
+        {
+          "id": "cad_092_prodotti_finiti-davanzale_vista_profilo_18",
+          "title": "Prodotti FINITI-Davanzale vista profilo[18]",
+          "source_file": "cad_092_Prodotti FINITI-Davanzale vista profilo[18].pdf",
+          "file": "drawings/cad_092_prodotti_finiti-davanzale_vista_profilo_18.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 53.53
+        },
+        {
+          "id": "cad_093_prodotti_finiti-davanzale_vista_dall_alto_30",
+          "title": "Prodotti FINITI-Davanzale vista dall'alto[30]",
+          "source_file": "cad_093_Prodotti FINITI-Davanzale vista dall'alto[30].pdf",
+          "file": "drawings/cad_093_prodotti_finiti-davanzale_vista_dall_alto_30.png",
+          "width": 2480,
+          "height": 2480,
+          "dpi": 300,
+          "scale_pct": 53.57
+        }
+      ],
+      "renders": []
+    },
+    {
+      "page_number": 51,
+      "section": "Chiusura",
+      "label": "Note",
+      "image": "pages/page_051.webp",
+      "drawings": [],
+      "renders": []
+    },
+    {
+      "page_number": 52,
+      "section": "Chiusura",
+      "label": "Retro di copertina",
+      "image": "pages/page_052.webp",
+      "drawings": [],
+      "renders": []
+    }
+  ]
+}

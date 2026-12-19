@@ -1,0 +1,19 @@
+{
+  "name": "lab-catalogo-2026",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@panzoom/panzoom": "^4.6.0",
+    "page-flip": "^2.0.7",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
