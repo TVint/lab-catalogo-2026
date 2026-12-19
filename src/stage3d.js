@@ -14,7 +14,6 @@ export class Stage3D {
     this.strip = document.getElementById('s3d-strip');
     this.explodeInput = document.getElementById('s3d-explode');
     this.explodeVal = document.getElementById('s3d-explode-val');
-    this.btnWire = document.getElementById('s3d-wireframe');
     this.btnAuto = document.getElementById('s3d-autorotate');
     this.btnReset = document.getElementById('s3d-reset');
     this.btnClose = document.getElementById('s3d-close');
@@ -22,7 +21,6 @@ export class Stage3D {
     this.items = [];
     this.activeIndex = 0;
     this.autoRotate = true;
-    this.wireframe = false;
     this.explodeTarget = 0;
     this.explodeCurrent = 0;
     this.initialized = false;
@@ -51,12 +49,6 @@ export class Stage3D {
       if (this.controls) this.controls.autoRotate = this.autoRotate;
     });
 
-    this.btnWire.addEventListener('click', () => {
-      this.wireframe = !this.wireframe;
-      this.btnWire.setAttribute('aria-pressed', String(this.wireframe));
-      this.applyWireframe();
-    });
-
     this.explodeInput.addEventListener('input', () => {
       const pct = Number(this.explodeInput.value);
       this.explodeTarget = pct / 100;
@@ -76,7 +68,7 @@ export class Stage3D {
     const w = this.viewport.clientWidth || window.innerWidth;
     const h = this.viewport.clientHeight || window.innerHeight;
     this.camera = new THREE.PerspectiveCamera(36, w / h, 0.1, 100);
-    this.camera.position.set(3.2, 2.2, 4.4);
+    this.camera.position.set(4.5, 2.7, 6.2);
 
     this.renderer = new THREE.WebGLRenderer({
       canvas: this.canvas,
@@ -96,8 +88,8 @@ export class Stage3D {
     this.controls.enableDamping = true;
     this.controls.dampingFactor = 0.065;
     this.controls.enablePan = false;
-    this.controls.minDistance = 1.8;
-    this.controls.maxDistance = 10.5;
+    this.controls.minDistance = 2.0;
+    this.controls.maxDistance = 16.0;
     this.controls.autoRotate = this.autoRotate;
     this.controls.autoRotateSpeed = 1.1;
 
@@ -240,7 +232,6 @@ export class Stage3D {
           this.gridHelper.position.y = built.floorY - 0.005;
         }
       }
-      this.applyWireframe();
       this.resetCamera();
     } catch (err) {
       console.error('Errore modello 3D:', err);
@@ -287,23 +278,12 @@ export class Stage3D {
     }
   }
 
-  applyWireframe() {
-    if (!this.currentRoot) return;
-    this.currentRoot.traverse((node) => {
-      if (node.isMesh && node.material) {
-        const mats = Array.isArray(node.material) ? node.material : [node.material];
-        mats.forEach((mat) => {
-          mat.wireframe = this.wireframe;
-          mat.transparent = this.wireframe ? true : mat.userData?.origTransparent || false;
-          mat.opacity = this.wireframe ? 0.68 : 1.0;
-        });
-      }
-    });
-  }
-
   resetCamera() {
     if (!this.camera || !this.controls) return;
-    this.camera.position.set(3.2, 2.0, 4.35);
+    const aspect = this.camera.aspect || 1;
+    // Pull further back on portrait mobile viewports so the entire 3D model has generous breathing room
+    const distScale = aspect < 1 ? Math.min(1.55, 1.08 / aspect * 0.72) : 1.0;
+    this.camera.position.set(4.5 * distScale, 2.65 * distScale, 6.2 * distScale);
     this.controls.target.set(0, 0, 0);
     this.controls.update();
   }
