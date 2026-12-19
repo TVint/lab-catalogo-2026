@@ -65,8 +65,15 @@
           <div id="spine-shadow" class="spine-shadow" aria-hidden="true"></div>
         </div>
 
-        <!-- Contextual Pills (visible cleanly on spreads with CAD/3D) -->
+        <!-- Contextual Pills (visible cleanly under active page/spread) -->
         <div id="context-bar" class="context-bar" aria-live="polite">
+          <button id="btn-zoom-page" class="context-pill context-pill--page" type="button" title="Ingrandisci la pagina fino al 600% (Z)">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5" />
+              <path d="M20 20l-4.2-4.2" />
+            </svg>
+            <span>Zoom Pagina</span>
+          </button>
           <button id="btn-open-cad" class="context-pill context-pill--cad" type="button" hidden>
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <circle cx="11" cy="11" r="6.5" />

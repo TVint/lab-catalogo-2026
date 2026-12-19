@@ -4,6 +4,7 @@ export class CadInspector {
   constructor(baseUrl) {
     this.baseUrl = baseUrl;
     this.modal = document.getElementById('cad-modal');
+    this.eyebrowEl = this.modal.querySelector('.eyebrow');
     this.titleEl = document.getElementById('cad-title');
     this.metaEl = document.getElementById('cad-meta');
     this.viewport = document.getElementById('cad-viewport');
@@ -95,7 +96,16 @@ export class CadInspector {
     const d = this.drawings[index];
 
     this.titleEl.textContent = d.title || d.source_file;
-    this.metaEl.textContent = `Pag. ${d.page_number ?? '—'} · ${d.width}×${d.height} px · ${d.dpi} DPI · Scala ${d.scale_pct}%`;
+    if (d.isPage) {
+      if (this.eyebrowEl) this.eyebrowEl.textContent = 'ZOOM PAGINA · 200 DPI';
+      this.metaEl.textContent = `${d.section || 'Catalogo'} · Pag. ${d.page_number ?? '—'} · ${d.width}×${d.height} px · 200 DPI`;
+      this.btnBlueprint.hidden = true;
+      if (this.blueprint) this.toggleBlueprint();
+    } else {
+      if (this.eyebrowEl) this.eyebrowEl.textContent = 'CAD INSPECTOR';
+      this.metaEl.textContent = `Pag. ${d.page_number ?? '—'} · ${d.width}×${d.height} px · ${d.dpi} DPI · Scala ${d.scale_pct}%`;
+      this.btnBlueprint.hidden = false;
+    }
 
     this.img.onload = () => {
       this.resetView();

@@ -409,6 +409,16 @@ input[type='search'] {
   transform: scale(0.97);
 }
 
+.context-pill--page {
+  border-color: rgba(255, 255, 255, 0.16);
+  color: rgba(243, 242, 238, 0.88);
+}
+
+.context-pill--page:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
 .context-pill--cad {
   border-color: rgba(142, 202, 230, 0.38);
   color: #e0f3fc;

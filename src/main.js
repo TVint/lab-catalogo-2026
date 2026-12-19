@@ -19,6 +19,7 @@ const els = {
   bookFrame: document.getElementById('book-frame'),
   flipbook: document.getElementById('flipbook'),
   spineShadow: document.getElementById('spine-shadow'),
+  btnZoomPage: document.getElementById('btn-zoom-page'),
   btnOpenCad: document.getElementById('btn-open-cad'),
   cadBadge: document.getElementById('cad-badge'),
   btnOpen3d: document.getElementById('btn-open-3d'),
@@ -711,6 +712,22 @@ function bindEvents() {
   });
 
   // Contextual spread pills
+  const openCurrentPagesZoom = () => {
+    const vis = getVisiblePageIndices(currentIndex);
+    const items = vis.map((i) => manifest.pages[i]).filter(Boolean).map((p) => ({
+      title: `Pag. ${pad2(p.page_number)} — ${p.label}`,
+      section: p.section,
+      page_number: p.page_number,
+      file: p.image,
+      width: manifest.page_size?.width || 1654,
+      height: manifest.page_size?.height || 2339,
+      dpi: 200,
+      scale_pct: 100,
+      isPage: true,
+    }));
+    if (items.length > 0) cadInspector.open(items, 0);
+  };
+  els.btnZoomPage.addEventListener('click', openCurrentPagesZoom);
   els.btnOpenCad.addEventListener('click', () => {
     if (activeSpreadDrawings.length > 0) cadInspector.open(activeSpreadDrawings, 0);
   });
@@ -788,6 +805,7 @@ function bindEvents() {
     else if (e.key === 'Home') goToPage(1);
     else if (e.key === 'End') goToPage(manifest.page_count);
     else if (e.key.toLowerCase() === 'f') toggleFullscreen();
+    else if (e.key.toLowerCase() === 'z') openCurrentPagesZoom();
   });
 
   // Responsive rebuild on resize / orientation change
