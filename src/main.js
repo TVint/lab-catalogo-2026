@@ -172,6 +172,7 @@ function initFlipbook(startIndex = 0) {
     maxShadowOpacity: 0.48,
     showCover: true,
     usePortrait: isMobile,
+    showPageCorners: !isMobile,
     mobileScrollSupport: false,
     swipeDistance: 26,
     clickEventForward: true,
@@ -593,7 +594,6 @@ function renderGalleryGrid() {
   els.galleryGrid.innerHTML = '';
 
   if (galleryCategory === 'Modelli 3D') {
-    const imgNodes = [];
     PROCEDURAL_MODELS.forEach((model, idx) => {
       const card = document.createElement('button');
       card.type = 'button';
@@ -601,16 +601,18 @@ function renderGalleryGrid() {
 
       const media = document.createElement('div');
       media.className = 'gallery-card-media gallery-card-media--3d';
-      const cachedUrl = getModelPreviewUrl(model.id);
-      if (cachedUrl) {
-        const img = document.createElement('img');
-        img.src = cachedUrl;
-        img.alt = model.title;
-        media.appendChild(img);
-      } else {
-        media.classList.add('is-loading');
-        imgNodes.push({ media, model });
-      }
+      const img = document.createElement('img');
+      img.src = `${BASE_URL}previews_3d/${model.id}.webp`;
+      img.alt = model.title;
+      img.loading = 'eager';
+      img.decoding = 'async';
+      img.onerror = () => {
+        ensureModelPreviews().then(() => {
+          const fallback = getModelPreviewUrl(model.id);
+          if (fallback) img.src = fallback;
+        });
+      };
+      media.appendChild(img);
 
       const info = document.createElement('div');
       info.className = 'gallery-card-info';
@@ -629,21 +631,6 @@ function renderGalleryGrid() {
       });
       els.galleryGrid.appendChild(card);
     });
-
-    if (imgNodes.length > 0) {
-      ensureModelPreviews().then(() => {
-        imgNodes.forEach(({ media, model }) => {
-          const url = getModelPreviewUrl(model.id);
-          media.classList.remove('is-loading');
-          if (!url) return;
-          const img = document.createElement('img');
-          img.src = url;
-          img.alt = model.title;
-          img.className = 'preview-fade-in';
-          media.appendChild(img);
-        });
-      });
-    }
     return;
   }
 
@@ -742,6 +729,53 @@ function bindEvents() {
   els.navNext.addEventListener('click', () => pageFlip?.flipNext());
   els.dockNext.addEventListener('click', () => pageFlip?.flipNext());
   els.btnFullscreen.addEventListener('click', toggleFullscreen);
+
+  // Mobile: tap anywhere on the current page to advance cleanly to the next page (without breaking swipes)
+  let touchStartX = 0;
+  let touchStartY = 0;
+  let touchStartAt = 0;
+  let touchMoved = false;
+  els.bookFrame.addEventListener(
+    'touchstart',
+    (e) => {
+      if (!isMobile || e.touches.length !== 1) return;
+      const t = e.touches[0];
+      touchStartX = t.clientX;
+      touchStartY = t.clientY;
+      touchStartAt = Date.now();
+      touchMoved = false;
+    },
+    { passive: true }
+  );
+  els.bookFrame.addEventListener(
+    'touchmove',
+    (e) => {
+      if (!isMobile || e.touches.length !== 1) return;
+      const t = e.touches[0];
+      if (Math.hypot(t.clientX - touchStartX, t.clientY - touchStartY) > 12) {
+        touchMoved = true;
+      }
+    },
+    { passive: true }
+  );
+  els.bookFrame.addEventListener(
+    'touchend',
+    () => {
+      if (!isMobile || !pageFlip || touchMoved) return;
+      const dt = Date.now() - touchStartAt;
+      if (dt > 360) return;
+      const pageBefore = currentIndex;
+      const total = manifest?.page_count || 0;
+      if (pageBefore >= total - 1) return;
+      // Wait briefly so we never double-flip if StPageFlip already reacted to the same tap
+      setTimeout(() => {
+        if (currentIndex === pageBefore && pageFlip.getState() === 'read') {
+          pageFlip.flipNext();
+        }
+      }, 65);
+    },
+    { passive: true }
+  );
 
   // Bottom Navigation Menu
   els.bnavToc.addEventListener('click', () => openSheet(els.tocDrawer, els.bnavToc));

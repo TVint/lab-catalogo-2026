@@ -254,9 +254,9 @@ function buildMaterials() {
       metalness: 0.82,
     }),
     darkSteel: new THREE.MeshStandardMaterial({
-      color: 0x26292f,
-      roughness: 0.35,
-      metalness: 0.85,
+      color: 0x454c58,
+      roughness: 0.38,
+      metalness: 0.62,
     }),
     greenBreak: new THREE.MeshStandardMaterial({
       color: 0x62b82a,
@@ -332,9 +332,9 @@ function makeHollowBoxGeometry(depth, height, archR, innerX, width, wallBottom =
     bevelSegments: 2,
     curveSegments: 24,
   });
-  // Rotate so box width runs along X axis, height along Y, depth along Z
+  // Rotate +90° around Y: shape X (0..depth) maps to -Z (-depth..0), extrude Z (0..width) maps to +X (0..width)
   geo.rotateY(Math.PI / 2);
-  geo.translate(-width / 2, 0, -depth / 2);
+  geo.translate(-width / 2, 0, depth / 2);
   return geo;
 }
 
@@ -368,7 +368,7 @@ function makeRectHollowBox(depth, height, cavityW, cavityOffset, width) {
     bevelSegments: 2,
   });
   geo.rotateY(Math.PI / 2);
-  geo.translate(-width / 2, 0, -depth / 2);
+  geo.translate(-width / 2, 0, depth / 2);
   return geo;
 }
 
@@ -837,7 +837,7 @@ export function buildProceduralModel(modelId, customMats = null) {
       wedge.closePath();
       const wedgeGeo = new THREE.ExtrudeGeometry(wedge, { depth: 2.2, bevelEnabled: true, bevelThickness: 0.01, bevelSize: 0.008 });
       wedgeGeo.rotateY(Math.PI / 2);
-      wedgeGeo.translate(-1.1, 0, -0.59);
+      wedgeGeo.translate(-1.1, 0, 0.59);
       addPart(group, parts, wedgeGeo, m.eps, [0, -0.22, -0.18], [0, -0.12, -0.35], 'Sottobancale EPS (pendenza 1%)');
 
       // XPS top insulation pad
@@ -873,7 +873,7 @@ export function buildProceduralModel(modelId, customMats = null) {
       sillShape.closePath();
       const sillGeo = new THREE.ExtrudeGeometry(sillShape, { depth: 2.02, bevelEnabled: false, curveSegments: 20 });
       sillGeo.rotateY(Math.PI / 2);
-      sillGeo.translate(-1.01, 0, -0.42);
+      sillGeo.translate(-1.01, 0, 0.42);
       addPart(group, parts, sillGeo, m.wood, [0, -0.78, 0.06], [0, -0.42, 0.45], 'Davanzale interno MDF/Legno');
       addPart(group, parts, new THREE.BoxGeometry(1.96, 0.05, 0.72), m.epsWhite, [0, -0.84, -0.02], [0, -0.62, 0.18], 'Isolamento EPS sp.10 (opz.)');
       break;

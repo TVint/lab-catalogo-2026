@@ -415,13 +415,16 @@ export class Stage3D {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'strip-thumb strip-thumb--model' + (i === this.activeIndex ? ' is-active' : '');
-      const previewUrl = getModelPreviewUrl(item.id);
-      if (previewUrl) {
-        const img = document.createElement('img');
-        img.src = previewUrl;
-        img.alt = '';
-        btn.appendChild(img);
-      }
+      const img = document.createElement('img');
+      img.src = item.id ? `${this.baseUrl}previews_3d/${item.id}.webp` : '';
+      img.alt = item.title || item.label || '';
+      img.loading = 'eager';
+      img.decoding = 'async';
+      img.onerror = () => {
+        const fallback = getModelPreviewUrl(item.id);
+        if (fallback) img.src = fallback;
+      };
+      btn.appendChild(img);
       const textWrap = document.createElement('div');
       textWrap.className = 'strip-thumb-text';
       const title = document.createElement('strong');
@@ -433,12 +436,5 @@ export class Stage3D {
       btn.addEventListener('click', () => this.showModel(i));
       this.strip.appendChild(btn);
     });
-
-    // Populate real WebGL previews into the strip once generated
-    if (this.items.some((it) => !previewCache.has(it.id))) {
-      ensureModelPreviews().then(() => {
-        if (this.isOpen()) this.renderStrip();
-      });
-    }
   }
 }
