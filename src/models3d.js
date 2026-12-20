@@ -577,8 +577,29 @@ function getMats() {
   return sharedMaterials;
 }
 
-export function buildProceduralModel(modelId) {
-  const m = getMats();
+export function createMaterials() {
+  return buildMaterials();
+}
+
+export function disposeMaterials(mats) {
+  if (!mats) return;
+  const disposedTex = new Set();
+  Object.values(mats).forEach((mat) => {
+    if (!mat) return;
+    if (mat.map && !disposedTex.has(mat.map)) {
+      disposedTex.add(mat.map);
+      mat.map.dispose();
+    }
+    if (mat.bumpMap && !disposedTex.has(mat.bumpMap)) {
+      disposedTex.add(mat.bumpMap);
+      mat.bumpMap.dispose();
+    }
+    mat.dispose?.();
+  });
+}
+
+export function buildProceduralModel(modelId, customMats = null) {
+  const m = customMats || getMats();
   const group = new THREE.Group();
   const parts = [];
 

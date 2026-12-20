@@ -1,7 +1,7 @@
 import './styles.css';
 import { PageFlip } from 'page-flip';
 import { CadInspector } from './cadInspector.js';
-import { Stage3D } from './stage3d.js';
+import { Stage3D, getModelPreviewUrl, ensureModelPreviews } from './stage3d.js';
 import { PROCEDURAL_MODELS, getModelForPage } from './models3d.js';
 
 const BASE_URL = import.meta.env.BASE_URL;
@@ -593,19 +593,24 @@ function renderGalleryGrid() {
   els.galleryGrid.innerHTML = '';
 
   if (galleryCategory === 'Modelli 3D') {
+    const imgNodes = [];
     PROCEDURAL_MODELS.forEach((model, idx) => {
       const card = document.createElement('button');
       card.type = 'button';
       card.className = 'gallery-card';
 
       const media = document.createElement('div');
-      media.className = 'gallery-card-media';
-      media.innerHTML = `
-        <svg viewBox="0 0 64 64" width="44" height="44" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
-          <path d="M32 6 54 18.5v27L32 58 10 45.5v-27L32 6Z"/>
-          <path d="M32 58V31M32 31 54 18.5M32 31 10 18.5" opacity="0.72"/>
-          <path d="M32 18 44 25v14l-12 7-12-7V25l12-7Z" opacity="0.35"/>
-        </svg>`;
+      media.className = 'gallery-card-media gallery-card-media--3d';
+      const cachedUrl = getModelPreviewUrl(model.id);
+      if (cachedUrl) {
+        const img = document.createElement('img');
+        img.src = cachedUrl;
+        img.alt = model.title;
+        media.appendChild(img);
+      } else {
+        media.classList.add('is-loading');
+        imgNodes.push({ media, model });
+      }
 
       const info = document.createElement('div');
       info.className = 'gallery-card-info';
@@ -624,6 +629,21 @@ function renderGalleryGrid() {
       });
       els.galleryGrid.appendChild(card);
     });
+
+    if (imgNodes.length > 0) {
+      ensureModelPreviews().then(() => {
+        imgNodes.forEach(({ media, model }) => {
+          const url = getModelPreviewUrl(model.id);
+          media.classList.remove('is-loading');
+          if (!url) return;
+          const img = document.createElement('img');
+          img.src = url;
+          img.alt = model.title;
+          img.className = 'preview-fade-in';
+          media.appendChild(img);
+        });
+      });
+    }
     return;
   }
 

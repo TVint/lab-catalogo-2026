@@ -1,6 +1,100 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
-import { PROCEDURAL_MODELS, buildProceduralModel } from './models3d.js';
+import {
+  PROCEDURAL_MODELS,
+  buildProceduralModel,
+  createMaterials,
+  disposeMaterials,
+} from './models3d.js';
+
+const previewCache = new Map();
+let previewPromise = null;
+
+function generateModelPreviews(size = 320) {
+  if (previewPromise) return previewPromise;
+  previewPromise = new Promise((resolve) => {
+    // Yield one frame so the drawer opens immediately with smooth shimmer placeholders
+    requestAnimationFrame(() => {
+      let renderer = null;
+      let mats = null;
+      try {
+        const canvas = document.createElement('canvas');
+        canvas.width = size;
+        canvas.height = size;
+
+        renderer = new THREE.WebGLRenderer({
+          canvas,
+          antialias: true,
+          alpha: true,
+          preserveDrawingBuffer: true,
+          powerPreference: 'default',
+        });
+        renderer.setPixelRatio(1);
+        renderer.setSize(size, size, false);
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.12;
+        renderer.outputColorSpace = THREE.SRGBColorSpace;
+        renderer.setClearColor(0x000000, 0);
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 50);
+        camera.position.set(4.6, 2.75, 6.2);
+        camera.lookAt(0, 0, 0);
+
+        const hemi = new THREE.HemisphereLight(0xf6f8ff, 0x332d26, 1.35);
+        scene.add(hemi);
+        const key = new THREE.DirectionalLight(0xfff4e4, 2.5);
+        key.position.set(4.8, 6.2, 4.2);
+        scene.add(key);
+        const fill = new THREE.DirectionalLight(0xb2d4f0, 1.0);
+        fill.position.set(-4.5, 2.6, 2.2);
+        scene.add(fill);
+        const rim = new THREE.DirectionalLight(0xffe1b8, 0.9);
+        rim.position.set(-2.5, 3.2, -4.5);
+        scene.add(rim);
+
+        mats = createMaterials();
+
+        for (const model of PROCEDURAL_MODELS) {
+          if (previewCache.has(model.id)) continue;
+          const { root } = buildProceduralModel(model.id, mats);
+          scene.add(root);
+          renderer.clear();
+          renderer.render(scene, camera);
+
+          let url = canvas.toDataURL('image/webp', 0.88);
+          if (!url.startsWith('data:image/webp')) {
+            url = canvas.toDataURL('image/png');
+          }
+          previewCache.set(model.id, url);
+
+          scene.remove(root);
+          root.traverse((node) => {
+            if (node.geometry) node.geometry.dispose();
+          });
+        }
+      } catch (err) {
+        console.warn('Preview WebGL non disponibili:', err);
+      } finally {
+        if (mats) disposeMaterials(mats);
+        if (renderer) {
+          renderer.dispose();
+          renderer.forceContextLoss?.();
+        }
+      }
+      resolve(previewCache);
+    });
+  });
+  return previewPromise;
+}
+
+export function getModelPreviewUrl(modelId) {
+  return previewCache.get(modelId) || null;
+}
+
+export function ensureModelPreviews() {
+  return generateModelPreviews(320);
+}
 
 export class Stage3D {
   constructor(baseUrl) {
@@ -321,13 +415,30 @@ export class Stage3D {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'strip-thumb strip-thumb--model' + (i === this.activeIndex ? ' is-active' : '');
+      const previewUrl = getModelPreviewUrl(item.id);
+      if (previewUrl) {
+        const img = document.createElement('img');
+        img.src = previewUrl;
+        img.alt = '';
+        btn.appendChild(img);
+      }
+      const textWrap = document.createElement('div');
+      textWrap.className = 'strip-thumb-text';
       const title = document.createElement('strong');
       title.textContent = item.title || item.label;
       const sub = document.createElement('small');
       sub.textContent = item.category;
-      btn.append(title, sub);
+      textWrap.append(title, sub);
+      btn.appendChild(textWrap);
       btn.addEventListener('click', () => this.showModel(i));
       this.strip.appendChild(btn);
     });
+
+    // Populate real WebGL previews into the strip once generated
+    if (this.items.some((it) => !previewCache.has(it.id))) {
+      ensureModelPreviews().then(() => {
+        if (this.isOpen()) this.renderStrip();
+      });
+    }
   }
 }
