@@ -183,7 +183,7 @@ export class Stage3D {
     this.controls.dampingFactor = 0.065;
     this.controls.enablePan = false;
     this.controls.minDistance = 2.0;
-    this.controls.maxDistance = 16.0;
+    this.controls.maxDistance = 22.0;
     this.controls.autoRotate = this.autoRotate;
     this.controls.autoRotateSpeed = 1.1;
 
@@ -375,8 +375,8 @@ export class Stage3D {
   resetCamera() {
     if (!this.camera || !this.controls) return;
     const aspect = this.camera.aspect || 1;
-    // Pull further back on portrait mobile viewports so the entire 3D model has generous breathing room
-    const distScale = aspect < 1 ? Math.min(1.55, 1.08 / aspect * 0.72) : 1.0;
+    // Generous framing on narrow portrait mobile viewports so rotated/exploded 3D models never clip
+    const distScale = aspect < 1 ? Math.min(2.15, Math.max(1.4, 1.05 / aspect)) : 1.0;
     this.camera.position.set(4.5 * distScale, 2.65 * distScale, 6.2 * distScale);
     this.controls.target.set(0, 0, 0);
     this.controls.update();

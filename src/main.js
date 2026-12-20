@@ -592,12 +592,13 @@ function buildGallery() {
 
 function renderGalleryGrid() {
   els.galleryGrid.innerHTML = '';
+  els.galleryGrid.classList.toggle('gallery-grid--models', galleryCategory === 'Modelli 3D');
 
   if (galleryCategory === 'Modelli 3D') {
     PROCEDURAL_MODELS.forEach((model, idx) => {
       const card = document.createElement('button');
       card.type = 'button';
-      card.className = 'gallery-card';
+      card.className = 'gallery-card gallery-card--3d';
 
       const media = document.createElement('div');
       media.className = 'gallery-card-media gallery-card-media--3d';
@@ -622,7 +623,10 @@ function renderGalleryGrid() {
       const name = document.createElement('div');
       name.className = 'gallery-card-name';
       name.textContent = model.title;
-      info.append(cat, name);
+      const sub = document.createElement('div');
+      sub.className = 'gallery-card-sub';
+      sub.textContent = model.subtitle || '';
+      info.append(cat, name, sub);
 
       card.append(media, info);
       card.addEventListener('click', () => {
